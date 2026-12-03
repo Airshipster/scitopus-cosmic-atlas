@@ -64,7 +64,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Thor-Able I · Program: Pioneer-Able · First attempted deep space launch",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-able.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer0QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -84,7 +84,7 @@ window.ATLAS_DATA = {
             cosparId: "ABLE1",
             description: "Program: Pioneer-Able · First attempted deep space launch",
             rawDescription: "ag:usaf,bmd;fam:Pioneer-Able;m:38kg;dim:0.7x0.7x1.1m;sc:0.2;First attempted deep space launch",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-able.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -133,7 +133,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -156,7 +156,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-1",
             rawDescription: "ag:okb;fam:E-1;m:361kg;dim:1.0x1.0x3.4m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -223,7 +223,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Thor-Able I · Program: Pioneer-Able",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-able.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer0QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -243,7 +243,7 @@ window.ATLAS_DATA = {
             cosparId: "1958-007A",
             description: "Program: Pioneer-Able",
             rawDescription: "ag:nasa,usaf,bmd;fam:Pioneer-Able;m:38.3kg;dim:0.74x0.74x1.1m;sc:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-able.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -292,7 +292,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -315,7 +315,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-1",
             rawDescription: "ag:okb;fam:E-1;m:361kg;dim:1.0x1.0x3.4m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -370,7 +370,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Thor-Able I · Program: Pioneer-Able",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-able.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer0QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -390,7 +390,7 @@ window.ATLAS_DATA = {
             cosparId: "PION2",
             description: "Program: Pioneer-Able",
             rawDescription: "ag:nasa,usaf,bmd;fam:Pioneer-Able;m:42.6kg;dim:0.74x0.74x1.1m;sc:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-able.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -439,7 +439,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -462,7 +462,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-1",
             rawDescription: "ag:okb;fam:E-1;m:361kg;dim:1.0x1.0x3.4m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -541,7 +541,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Juno II · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer3-4.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer3QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -561,7 +561,7 @@ window.ATLAS_DATA = {
             cosparId: "1958-008A",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,jpl,abma;fam:Pioneer;m:5.87kg;dim:0.25x0.25x0.58m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer3-4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -663,7 +663,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-1 · First lunar flyby · First probe to escape Earth's gravity",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -689,7 +689,7 @@ window.ATLAS_DATA = {
             cosparId: "1959-012A",
             description: "Program: E-1 · First lunar flyby · First probe to escape Earth's gravity",
             rawDescription: "ag:okb;fam:E-1;First lunar flyby;First probe to escape Earth's gravity;m:361.3kg;dim:1.0x1.0x3.4m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -785,7 +785,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Juno II · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer3-4.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer3QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -805,7 +805,7 @@ window.ATLAS_DATA = {
             cosparId: "1959-013A",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,jpl,abma;fam:Pioneer;m:6.1kg;dim:0.25x0.25x0.58m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer3-4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -854,7 +854,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-1A",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e1a.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -877,7 +877,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-1A",
             rawDescription: "ag:okb;fam:E-1A;m:387kg;dim:1.0x1.0x3.4m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e1a.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -943,7 +943,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-1A · First lunar impact",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e1a.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -969,7 +969,7 @@ window.ATLAS_DATA = {
             cosparId: "1959-014A",
             description: "Program: E-1A · First lunar impact",
             rawDescription: "ag:okb;fam:E-1A;First lunar impact;m:390.2kg;dim:1.0x1.0x3.4m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e1a.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1071,7 +1071,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-3 · First lunar flyby · First images of the lunar farside",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e3.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1094,7 +1094,7 @@ window.ATLAS_DATA = {
             cosparId: "1959-008A",
             description: "Program: E-3 · First lunar flyby · First images of the lunar farside",
             rawDescription: "ag:okb;fam:E-3;First lunar flyby;First images of the lunar farside;m:278.5kg;dim:1.19x1.19x1.80m;sc:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1149,7 +1149,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-D Able IV · Program: Pioneer-Able",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-p3.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Moon&MCode=Pioneer_P3",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1169,7 +1169,7 @@ window.ATLAS_DATA = {
             cosparId: "PIONX",
             description: "Program: Pioneer-Able",
             rawDescription: "ag:nasa,usaf,bmd;fam:Pioneer-Able;m:169kg;dim:2.7x2.7x1.4m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-p3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1262,7 +1262,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Thor-Able IV · Program: Pioneer-Able · First solar orbiter probe",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer5.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer5QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1282,7 +1282,7 @@ window.ATLAS_DATA = {
             cosparId: "1960-001A",
             description: "Program: Pioneer-Able · First solar orbiter probe",
             rawDescription: "ag:nasa,gsfc;fam:Pioneer-Able;First solar orbiter probe;m:47.4kg;dim:1.4x1.4x0.66m;sc:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer5.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1331,7 +1331,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-3",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e3.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1354,7 +1354,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-3",
             rawDescription: "ag:okb;fam:E-3;m:279kg;dim:1.19x1.19x1.80m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1403,7 +1403,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vostok-L 8K72 · Program: E-3",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e3.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1426,7 +1426,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-3",
             rawDescription: "ag:okb;fam:E-3;m:279kg;dim:1.19x1.19x1.80m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1481,7 +1481,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-D Able V · Program: Pioneer-Able",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-p3.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Moon&MCode=Pioneer_P-30",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1501,7 +1501,7 @@ window.ATLAS_DATA = {
             cosparId: "PIONY",
             description: "Program: Pioneer-Able",
             rawDescription: "ag:nasa,usaf,bmd;fam:Pioneer-Able;m:175.5kg;dim:2.7x2.7x1.4m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-p3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1550,7 +1550,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 1M · First attempted Mars probe",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-1m.png",
         sourceUrl: "https://www.astronautix.com/craft/mars1m.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1570,7 +1570,7 @@ window.ATLAS_DATA = {
             cosparId: "MARSNIK1",
             description: "Program: 1M · First attempted Mars probe",
             rawDescription: "ag:okb;fam:1M;m:480kg;dim:3.5x1.05x2.03m;sc:0.25;First attempted Mars probe",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-1m.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1619,7 +1619,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 1M",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-1m.png",
         sourceUrl: "https://www.astronautix.com/craft/mars1m.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1639,7 +1639,7 @@ window.ATLAS_DATA = {
             cosparId: "MARSNIK2",
             description: "Program: 1M",
             rawDescription: "ag:okb;fam:1M;m:480kg;dim:3.5x1.05x2.03m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-1m.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1694,7 +1694,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-D Able V · Program: Pioneer-Able",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-p3.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Moon&MCode=Pioneer_P-31",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1714,7 +1714,7 @@ window.ATLAS_DATA = {
             cosparId: "PIONZ",
             description: "Program: Pioneer-Able",
             rawDescription: "ag:nasa,usaf,bmd;fam:Pioneer-Able;m:176kg;dim:2.7x2.7x1.4m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-p3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1775,7 +1775,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 1VA · First attempted Venus probe",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-1va.png",
         sourceUrl: "https://www.astronautix.com/craft/venra1va.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1798,7 +1798,7 @@ window.ATLAS_DATA = {
             cosparId: "1961-002A",
             description: "Program: 1VA · First attempted Venus probe",
             rawDescription: "ag:okb;fam:1VA;m:~645kg;dim:3.5x1.05x2.03m;First attempted Venus probe",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-1va.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1888,7 +1888,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 1VA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-1va.png",
         sourceUrl: "https://www.astronautix.com/craft/venra1va.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -1911,7 +1911,7 @@ window.ATLAS_DATA = {
             cosparId: "1961-003A",
             description: "Program: 1VA",
             rawDescription: "ag:okb;fam:1VA;m:643.5kg;dim:3.5x1.05x2.03m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-1va.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -1992,7 +1992,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger1-2.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2015,7 +2015,7 @@ window.ATLAS_DATA = {
             cosparId: "1961-021A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:306.18kg;dim:5.2x1.5x4.0m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger1-2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2096,7 +2096,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger1-2.png",
         sourceUrl: "https://hnssdcnssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2119,7 +2119,7 @@ window.ATLAS_DATA = {
             cosparId: "1961-032A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:306.18kg;dim:5.2x1.5x4.0m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger1-2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2241,7 +2241,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger3-5.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2267,7 +2267,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-001A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:330kg;dim:5.2x1.5x3.1m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger3-5.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2348,7 +2348,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger3-5.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2374,7 +2374,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-012A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:331.12kg;dim:5.2x1.5x3.1m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger3-5.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2426,7 +2426,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Mariner-R",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner1-2.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner12QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2446,7 +2446,7 @@ window.ATLAS_DATA = {
             cosparId: "MARIN1",
             description: "Program: Mariner-R",
             rawDescription: "ag:nasa,jpl;fam:Mariner-R;m:202.8kg;dim:5.05x3.66x1.04m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner1-2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2507,7 +2507,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 2MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-2mv.png",
         sourceUrl: "https://www.mentallandscape.com/V_Venus.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2530,7 +2530,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-040A",
             description: "Program: 2MV",
             rawDescription: "ag:okb;fam:2MV;m:890kg;dim:4.0x1.1x3.3m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-2mv.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2623,7 +2623,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Mariner-R · First successful Venus flyby",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner1-2.png",
         sourceUrl: "https://www.jpl.nasa.gov/mariner2/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2649,7 +2649,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-041A",
             description: "Program: Mariner-R · First successful Venus flyby",
             rawDescription: "ag:nasa,jpl;fam:Mariner-R;First successful Venus flyby;m:203.6kg;dim:5.05x3.66x1.04m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner1-2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2722,7 +2722,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 2MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-2mv.png",
         sourceUrl: "https://www.mentallandscape.com/V_Venus.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2745,7 +2745,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-043A",
             description: "Program: 2MV",
             rawDescription: "ag:okb;fam:2MV;m:~890kg;dim:4.0x1.1x3.3m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-2mv.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2794,7 +2794,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 2MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-2mv.png",
         sourceUrl: "https://www.astronautix.com/craft/mars2mv2.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2817,7 +2817,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-045A",
             description: "Program: 2MV",
             rawDescription: "ag:okb;fam:2MV;m:~890kg;dim:4.0x1.1x3.3m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-2mv.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -2927,7 +2927,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger3-5.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -2953,7 +2953,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-055A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:342.6kg;dim:5.2x1.5x3.1m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger3-5.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3014,7 +3014,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 2MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-2mv4.png",
         sourceUrl: "https://www.astronautix.com/craft/mars2mv4.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3034,7 +3034,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-057A",
             description: "Program: 2MV",
             rawDescription: "ag:okb;fam:2MV;m:894kg;dim:4.0x1.1x3.3m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-2mv4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3136,7 +3136,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 2MV · First probe towards Mars",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-2mv4.png",
         sourceUrl: "https://www.astronautix.com/craft/mars2mv4.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3156,7 +3156,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-061A",
             description: "Program: 2MV · First probe towards Mars",
             rawDescription: "ag:okb;fam:2MV;m:893.5kg;dim:4.0x1.1x3.3m;First probe towards Mars",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-2mv4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3217,7 +3217,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 2MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-2mv3.png",
         sourceUrl: "https://www.astronautix.com/craft/mars2mv3.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3237,7 +3237,7 @@ window.ATLAS_DATA = {
             cosparId: "1962-062A",
             description: "Program: 2MV",
             rawDescription: "ag:okb;fam:2MV;m:1097kg;dim:4.0x1.1x3.3m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-2mv3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3298,7 +3298,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78L/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://www.astronautix.com/craft/lunae6.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3318,7 +3318,7 @@ window.ATLAS_DATA = {
             cosparId: "1963-001A",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1420kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3367,7 +3367,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78L/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3390,7 +3390,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1420kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3497,7 +3497,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78L/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3520,7 +3520,7 @@ window.ATLAS_DATA = {
             cosparId: "1963-008B",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1422kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3581,7 +3581,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 3MV · Test Flight?",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/zond-3mv1a.png",
         sourceUrl: "https://www.astronautix.com/craft/ven3mv1a.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3601,7 +3601,7 @@ window.ATLAS_DATA = {
             cosparId: "1963-044A",
             description: "Program: 3MV · Test Flight?",
             rawDescription: "ag:okb;fam:3MV;Test Flight?;m:~800kg;dim:4.0x1.1x3.6m;w:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/zond-3mv1a.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3682,7 +3682,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger6-9.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3708,7 +3708,7 @@ window.ATLAS_DATA = {
             cosparId: "1964-007A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:364.69kg;dim:4.6x1.5x3.6m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3757,7 +3757,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/zond-3mv1a.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3780,7 +3780,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 3MV",
             rawDescription: "ag:okb;fam:3MV;m:~800kg;dim:4.0x1.1x3.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/zond-3mv1a.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3829,7 +3829,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3852,7 +3852,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1420kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -3913,7 +3913,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/zond-3mv1a.png",
         sourceUrl: "https://www.astronautix.com/craft/vena3mv1.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -3933,7 +3933,7 @@ window.ATLAS_DATA = {
             cosparId: "1964-014A",
             description: "Program: 3MV",
             rawDescription: "ag:okb;fam:3MV;m:948kg;dim:4.0x1.1x3.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/zond-3mv1a.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4023,7 +4023,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/zond-3mv1a.png",
         sourceUrl: "https://www.astronautix.com/craft/vena3mv1.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4043,7 +4043,7 @@ window.ATLAS_DATA = {
             cosparId: "1964-016D",
             description: "Program: 3MV",
             rawDescription: "ag:okb;fam:3MV;m:948kg;dim:4.0x1.1x3.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/zond-3mv1a.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4092,7 +4092,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4115,7 +4115,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1420kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4208,7 +4208,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger6-9.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4234,7 +4234,7 @@ window.ATLAS_DATA = {
             cosparId: "1964-041A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:365.6kg;dim:4.6x1.5x3.6m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4298,7 +4298,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-D · Program: Mariner-64",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner3-4.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner34QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4321,7 +4321,7 @@ window.ATLAS_DATA = {
             cosparId: "1964-073A",
             description: "Program: Mariner-64",
             rawDescription: "ag:nasa,jpl;fam:Mariner-64;m:260.8kg;dim:6.88x6.88x2.89m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner3-4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4414,7 +4414,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-D · Program: Mariner-64 · First successful Mars flyby",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner3-4.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner34QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4437,7 +4437,7 @@ window.ATLAS_DATA = {
             cosparId: "1964-077A",
             description: "Program: Mariner-64 · First successful Mars flyby",
             rawDescription: "ag:nasa,jpl;fam:Mariner-64;First successful Mars flyby;m:260.8kg;dim:6.88x6.88x2.89m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner3-4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4539,7 +4539,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 3MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/zond-3mv4.png",
         sourceUrl: "https://www.astronautix.com/craft/mar3mv4a.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4559,7 +4559,7 @@ window.ATLAS_DATA = {
             cosparId: "1964-078C",
             description: "Program: 3MV",
             rawDescription: "ag:okb;fam:3MV;m:996kg;m0:1145kg;dim:4.0x1.1x3.6m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/zond-3mv4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4637,7 +4637,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn I · Program: Pegasus · Micrometeorite Research",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pegasus.png",
         sourceUrl: "https://history.msfc.nasa.gov/ess/pegasus.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4660,7 +4660,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-009A",
             description: "Program: Pegasus · Micrometeorite Research",
             rawDescription: "ag:nasa;fam:Pegasus;Micrometeorite Research;m0:1451.5kg;m:10500g;dim:29.3x4.3x5.3m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pegasus.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4753,7 +4753,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger6-9.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4779,7 +4779,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-010A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:366.87kg;dim:4.6x1.5x3.6m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4831,7 +4831,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3C Centaur-C · Program: Surveyor · Surveyor Test Flight 1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor-sd.png",
         sourceUrl: "https://www.astronautix.com/lvs/atlrlv3c.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4854,7 +4854,7 @@ window.ATLAS_DATA = {
             cosparId: "ATCEN5",
             description: "Program: Surveyor · Surveyor Test Flight 1",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;Surveyor Test Flight 1;m:951kg;dim:3.05x3.05x16.2m;w:0.3;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor-sd.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -4915,7 +4915,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78L/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://www.astronautix.com/craft/lunae6.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -4935,7 +4935,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-018A",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1470kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5028,7 +5028,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3 Agena-B · Program: Ranger",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ranger6-9.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/ranger.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5054,7 +5054,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-023A",
             description: "Program: Ranger",
             rawDescription: "ag:nasa,jpl;fam:Ranger;m:366.87kg;dim:4.6x1.5x3.6m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ranger6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5103,7 +5103,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5126,7 +5126,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1470kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5221,7 +5221,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6 · First soft landing attempt",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5244,7 +5244,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-036A",
             description: "Program: E-6 · First soft landing attempt",
             rawDescription: "ag:okb;fam:E-6;m:1476kg;dim:1.5x1.0x2.7m;First soft landing attempt",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         }, {
             name: "Luna 5 Lander",
             rawNames: "{Luna 5 Lander}",
@@ -5255,7 +5255,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5333,7 +5333,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn I · Program: Pegasus · Micrometeorite Research",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pegasus.png",
         sourceUrl: "https://history.msfc.nasa.gov/ess/pegasus.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5356,7 +5356,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-039A",
             description: "Program: Pegasus · Micrometeorite Research",
             rawDescription: "ag:nasa;fam:Pegasus;Micrometeorite Research;m0:1451.5kg;m:10460g;dim:29.3x4.3x5.3m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pegasus.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5451,7 +5451,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5474,7 +5474,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-044A",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1442kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5568,7 +5568,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: 3MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/zond-3mv4.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5594,7 +5594,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-056A",
             description: "Program: 3MV",
             rawDescription: "ag:okb;fam:3MV;m:1145kg;m0:950kg;dim:4.0x1.1x3.6m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/zond-3mv4.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -5683,7 +5683,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn I · Program: Pegasus · Micrometeorite Research",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pegasus.png",
         sourceUrl: "https://history.msfc.nasa.gov/ess/pegasus.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5706,7 +5706,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-060A",
             description: "Program: Pegasus · Micrometeorite Research",
             rawDescription: "ag:nasa;fam:Pegasus;Micrometeorite Research;m0:1451.5kg;m:10500g;dim:29.3x4.3x5.3m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pegasus.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5775,7 +5775,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3C Centaur-D · Program: Surveyor · Surveyor Test Flight 2",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor-sd.png",
         sourceUrl: "https://www.astronautix.com/lvs/atlrlv3c.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5798,7 +5798,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-064A",
             description: "Program: Surveyor · Surveyor Test Flight 2",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;Surveyor Test Flight 2;m:950kg;dim:3.05x3.05x16.2m;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor-sd.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -5893,7 +5893,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -5916,7 +5916,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-077A",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1506kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         }, {
             name: "Luna 7 Lander",
             rawNames: "{Luna 7 Lander}",
@@ -5927,7 +5927,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6005,7 +6005,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-3mv4.png",
         sourceUrl: "https://www.astronautix.com/craft/vena3mv4.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6028,7 +6028,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-091A",
             description: "Program: 3MV",
             rawDescription: "ag:okb;fam:3MV;m:963kg;dim:4.0x1.1x3.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3mv4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6123,7 +6123,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3MV · First Venus impact",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-3mv3.png",
         sourceUrl: "https://www.astronautix.com/craft/vena3mv3.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6146,7 +6146,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-092A",
             description: "Program: 3MV · First Venus impact",
             rawDescription: "ag:okb;fam:3MV;First Venus impact;m:958kg;dim:4.0x1.1x3.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3mv3.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6207,7 +6207,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3MV",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-3mv4.png",
         sourceUrl: "https://www.astronautix.com/craft/vena3mv4.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6230,7 +6230,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-094A",
             description: "Program: 3MV",
             rawDescription: "ag:okb;fam:3MV;m:~950kg;dim:4.0x1.1x3.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3mv4.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6325,7 +6325,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78/Blok-L · Program: E-6",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6348,7 +6348,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-099A",
             description: "Program: E-6",
             rawDescription: "ag:okb;fam:E-6;m:1552kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6.png" ]
         }, {
             name: "Luna 8 Lander",
             rawNames: "{Luna 8 Lander}",
@@ -6359,7 +6359,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6440,7 +6440,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta E · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer6-9.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer6QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6463,7 +6463,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-105A",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,arc;fam:Pioneer;m:146kg;dim:4.5x4.5x2.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6556,7 +6556,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6M · First successful Moon landing",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6m.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6582,7 +6582,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-006A",
             description: "Program: E-6M · First successful Moon landing",
             rawDescription: "ag:lav,iki;fam:E-6M;First successful Moon landing;m:1584kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6m.png" ]
         }, {
             name: "Luna 9 Lander",
             rawNames: "{Luna 9 Lander}",
@@ -6593,7 +6593,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6657,7 +6657,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6S",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6s-cr.png",
         sourceUrl: "https://www.astronautix.com/craft/lunae6s.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6677,7 +6677,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-017A",
             description: "Program: E-6S",
             rawDescription: "ag:lav,iki;fam:E-6S;m:1580kg;m0:540kg;dim:1.5x1.0x3.0m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6s-cr.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6770,7 +6770,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6S · First Moon orbiter",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6s.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6796,7 +6796,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-027A",
             description: "Program: E-6S · First Moon orbiter",
             rawDescription: "ag:lav,iki;fam:E-6S;First Moon orbiter;m:1582kg;m0:540kg;dim:1.5x1.0x3.0m;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6s.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6865,7 +6865,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3C Centaur-D · Program: Surveyor · Surveyor Test Flight 3",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor-sd.png",
         sourceUrl: "https://www.astronautix.com/lvs/atlrlv3c.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6888,7 +6888,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-030A",
             description: "Program: Surveyor · Surveyor Test Flight 3",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;Surveyor Test Flight 3;m:784kg;dim:3.05x3.05x16.2m;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor-sd.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -6969,7 +6969,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3C Centaur-D · Program: Surveyor",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/surveyor.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -6992,7 +6992,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-045A",
             description: "Program: Surveyor",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;m:995.2kg;dim:4.27x4.27x3.05m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7085,7 +7085,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta E1 · Program: Explorer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/imp.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Moon&MCode=Explorer_33",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7105,7 +7105,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-058A",
             description: "Program: Explorer",
             rawDescription: "ag:nasa,gsfc;fam:Explorer;m:93.4kg;dim:4.5x2.8x1.2m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/imp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7220,7 +7220,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3 Agena-D · Program: LO · First image of Earth from the Moon",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunarorbiter.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarorb.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7252,7 +7252,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-073A",
             description: "Program: LO · First image of Earth from the Moon",
             rawDescription: "ag:nasa,larc;fam:LO;m:385.6kg;dim:5.33x8.0x2.08m;sc:0.6;First image of Earth from the Moon",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunarorbiter.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7333,7 +7333,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta E1 · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer6-9.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer6QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7356,7 +7356,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-075A",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,arc;fam:Pioneer;m:138kg;dim:4.5x4.5x2.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7449,7 +7449,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6LF",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6lf.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7472,7 +7472,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-073A",
             description: "Program: E-6LF",
             rawDescription: "ag:lav,iki;fam:E-6LF;m:1640kg;dim:1.6x1.5x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6lf.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7558,7 +7558,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3C Centaur-D · Program: Surveyor",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/surveyor.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7581,7 +7581,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-084A",
             description: "Program: Surveyor",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;m:995.2kg;dim:4.27x4.27x3.05m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7691,7 +7691,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6LF",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6lf.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7717,7 +7717,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-094A",
             description: "Program: E-6LF",
             rawDescription: "ag:lav,iki;fam:E-6LF;m:1620kg;dim:1.6x1.5x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6lf.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7832,7 +7832,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3 Agena-D · Program: LO",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunarorbiter.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarorb.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7864,7 +7864,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-100A",
             description: "Program: LO",
             rawDescription: "ag:nasa,larc;fam:LO;m:385.6kg;dim:5.33x8.0x2.08m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunarorbiter.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -7957,7 +7957,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6M",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6m.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -7983,7 +7983,7 @@ window.ATLAS_DATA = {
             cosparId: "1966-116A",
             description: "Program: E-6M",
             rawDescription: "ag:lav,iki;fam:E-6M;m:1584kg;dim:1.5x1.0x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6m.png" ]
         }, {
             name: "Luna 13 Lander",
             rawNames: "{Luna 13 Lander}",
@@ -7994,7 +7994,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8109,7 +8109,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3 Agena-D · Program: LO",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunarorbiter.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarorb.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8141,7 +8141,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-008A",
             description: "Program: LO",
             rawDescription: "ag:nasa,larc;fam:LO;m:385.6kg;dim:5.33x8.0x2.08m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunarorbiter.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8234,7 +8234,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3C Centaur-D · Program: Surveyor · First spacecraft visited by humans beyond Earth (Apollo 12)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/surveyor.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8257,7 +8257,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-035A",
             description: "Program: Surveyor · First spacecraft visited by humans beyond Earth (Apollo 12)",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;First spacecraft visited by humans beyond Earth (Apollo 12);m:997.9kg;dim:4.27x4.27x3.05m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8384,7 +8384,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3 Agena-D · Program: LO",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunarorbiter.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarorb.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8416,7 +8416,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-041A",
             description: "Program: LO",
             rawDescription: "ag:nasa,larc;fam:LO;m:385.6kg;dim:5.33x8.0x2.08m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunarorbiter.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8492,7 +8492,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6LS · Test Flight",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6s-cr.png",
         sourceUrl: "https://www.astronautix.com/craft/lunae6ls.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8512,7 +8512,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-046A",
             description: "Program: E-6LS · Test Flight",
             rawDescription: "ag:lav,iki;fam:E-6LS;Test Flight;m:~1700kg;dim:1.6x1.5x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6s-cr.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8621,7 +8621,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 1V (V-67) · First Venus atmospheric probe",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-1v.png",
         sourceUrl: "https://www.astronautix.com/craft/ven1vv67.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8644,7 +8644,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-058A",
             description: "Program: 1V (V-67) · First Venus atmospheric probe",
             rawDescription: "ag:lav,iki;fam:1V (V-67);First Venus atmospheric probe;m:1106kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-1v.png" ]
         }, {
             name: "Venera 4 Descent Probe",
             rawNames: "{Venera 4 Descent Probe}",
@@ -8655,7 +8655,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:377kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-1vp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8760,7 +8760,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3 Agena-D · Program: Mariner-67",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner5.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner5QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8780,7 +8780,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-060A",
             description: "Program: Mariner-67",
             rawDescription: "ag:nasa,jpl;fam:Mariner-67;m:244.9kg;dim:5.56x5.56x2.89m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner5.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8844,7 +8844,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 1V (V-67)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-1v.png",
         sourceUrl: "https://www.astronautix.com/craft/ven1vv67.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8867,7 +8867,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-058A",
             description: "Program: 1V (V-67)",
             rawDescription: "ag:lav,iki;fam:1V (V-67);m:~1100kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-1v.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -8965,7 +8965,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-LV3C Centaur-D · Program: Surveyor",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor.png",
         sourceUrl: "https://www.lpi.usra.edu/lunar/missions/surveyor/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -8985,7 +8985,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-068A",
             description: "Program: Surveyor",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;m:1037.4kg;dim:4.27x4.27x3.05m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9066,7 +9066,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta E1 · Program: Explorer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/imp.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Moon&MCode=Explorer_33",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9086,7 +9086,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-070A",
             description: "Program: Explorer",
             rawDescription: "ag:nasa,gsfc;fam:Explorer;m:104.3kg;dim:4.5x2.8x1.2m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/imp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9201,7 +9201,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3 Agena-D · Program: LO",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunarorbiter.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarorb.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9233,7 +9233,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-075A",
             description: "Program: LO",
             rawDescription: "ag:nasa,larc;fam:LO;m:390kg;dim:5.33x8.0x2.08m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunarorbiter.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9326,7 +9326,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Surveyor · First in-situ soil analysis",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/surveyor.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9349,7 +9349,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-084A",
             description: "Program: Surveyor · First in-situ soil analysis",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;First in-situ soil analysis;m:1006kg;dim:4.27x4.27x3.05m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9398,7 +9398,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9421,7 +9421,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 7K-L1",
             rawDescription: "ag:tsk;fam:7K-L1;m:5680kg;m0:4980kg;dim:9.8x2.7x5.3m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9526,7 +9526,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Surveyor · First liftoff from the Moon",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/surveyor.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9549,7 +9549,7 @@ window.ATLAS_DATA = {
             cosparId: "1967-112A",
             description: "Program: Surveyor · First liftoff from the Moon",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;First liftoff from the Moon;m:1008.3kg;dim:4.27x4.27x3.05m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9598,7 +9598,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9621,7 +9621,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 7K-L1",
             rawDescription: "ag:tsk;fam:7K-L1;m:5680kg;m0:4980kg;dim:9.8x2.7x5.3m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9702,7 +9702,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta E1 · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer6-9.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer6QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9725,7 +9725,7 @@ window.ATLAS_DATA = {
             cosparId: "1965-123A",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,arc;fam:Pioneer;m:146kg;dim:4.5x4.5x2.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9818,7 +9818,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Surveyor",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/surveyor.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/surveyor.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9841,7 +9841,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-001A",
             description: "Program: Surveyor",
             rawDescription: "ag:nasa,jpl;fam:Surveyor;m:1040.1kg;dim:4.27x4.27x3.05m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/surveyor.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -9893,7 +9893,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6LS",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6lf.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -9916,7 +9916,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-6LS",
             rawDescription: "ag:lav,iki;fam:E-6LS;m:~1700kg;dim:1.6x1.5x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6lf.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -10003,7 +10003,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1 · Test Flight",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10023,7 +10023,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-013A",
             description: "Program: 7K-L1 · Test Flight",
             rawDescription: "ag:tsk;fam:7K-L1;Test Flight;m:5680kg;m0:4980kg;dim:9.8x2.7x5.3m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -10127,7 +10127,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: E-6LS",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e6lf.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10150,7 +10150,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-027A",
             description: "Program: E-6LS",
             rawDescription: "ag:lav,iki;fam:E-6LS;m:1670kg;dim:1.6x1.5x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e6lf.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -10199,7 +10199,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10222,7 +10222,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 7K-L1",
             rawDescription: "ag:tsk;fam:7K-L1;m:5680kg;m0:4980kg;dim:9.8x2.7x5.3m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -10321,7 +10321,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1 · First circumlunar Earth return · Carried turtles, flies, worms, plants, seeds, bacteria",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10344,7 +10344,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-076A",
             description: "Program: 7K-L1 · First circumlunar Earth return · Carried turtles, flies, worms, plants, seeds, bacteria",
             rawDescription: "ag:tsk;fam:7K-L1;First circumlunar Earth return;Carried turtles, flies, worms, plants, seeds, bacteria;m:5680kg;m0:4980kg;dim:9.8x2.7x5.3m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -10455,7 +10455,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn IB · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo7/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10478,7 +10478,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-089A",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;m:14781kg;dim:3.91x3.91x11.03m;sc:0.75",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm.png", "assets/probes/apollo7.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -10559,7 +10559,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta E1 · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer6-9.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer6QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10582,7 +10582,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-100A",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,arc;fam:Pioneer;m:147kg;dim:4.5x4.5x2.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -10698,7 +10698,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1 · Carried Biological Specimens",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10721,7 +10721,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-101A",
             description: "Program: 7K-L1 · Carried Biological Specimens",
             rawDescription: "ag:tsk;fam:7K-L1;Carried Biological Specimens;m:5680kg;m0:4980kg;dim:9.8x2.7x5.3m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -10868,7 +10868,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo · First crewed lunar orbiter",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo8/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -10891,7 +10891,7 @@ window.ATLAS_DATA = {
             cosparId: "1968-118A;1968-118B",
             description: "Program: Apollo · First crewed lunar orbiter",
             rawDescription: "ag:nasa;fam:Apollo;First crewed lunar orbiter;m:28817kg;dim:3.91x3.91x11.03m;sc:0.75",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm.png", "assets/probes/apollo8.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11000,7 +11000,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 2V (V-69)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-2v.png",
         sourceUrl: "https://www.astronautix.com/craft/ven2vv69.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11023,7 +11023,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-001A",
             description: "Program: 2V (V-69)",
             rawDescription: "ag:lav,iki;fam:2V (V-69);m:1130kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-2v.png" ]
         }, {
             name: "Venera 5 Descent Probe",
             rawNames: "{Venera 5 Descent Probe}",
@@ -11034,7 +11034,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:410kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-1vp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11143,7 +11143,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 2V (V-69)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-2v.png",
         sourceUrl: "https://www.astronautix.com/craft/ven2vv69.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11166,7 +11166,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-002A",
             description: "Program: 2V (V-69)",
             rawDescription: "ag:lav,iki;fam:2V (V-69);m:1130kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-2v.png" ]
         }, {
             name: "Venera 6 Descent Probe",
             rawNames: "{Venera 6 Descent Probe}",
@@ -11177,7 +11177,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:410kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-1vp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11226,7 +11226,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11249,7 +11249,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 7K-L1",
             rawDescription: "ag:tsk;fam:7K-L1;m:5680kg;m0:4980kg;dim:9.8x2.7x5.3m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11301,7 +11301,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunokhod-lander.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11324,7 +11324,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-8",
             rawDescription: "ag:lav,iki;fam:E-8;m:5590kg;m0:1814kg;dim:3.4x3.3x4.4m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunokhod-lander.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11373,7 +11373,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: N-1 · Program: 7K-L1S",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1s.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11396,7 +11396,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 7K-L1S",
             rawDescription: "ag:tsk;fam:7K-L1S;m:6900kg;dim:2.9x2.9x7.4m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1s.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11489,7 +11489,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Mariner-69",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner6-7.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner67QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11512,7 +11512,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-014A",
             description: "Program: Mariner-69",
             rawDescription: "ag:nasa,jpl;fam:Mariner-69;m:381kg;dim:5.79x5.79x3.35m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner6-7.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11612,7 +11612,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo9/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11635,7 +11635,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-018A;1969-018B",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;m:26801kg,14575kg;dim:4.3x4.1x16.8m",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11728,7 +11728,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Mariner-69",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner6-7.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner67QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11751,7 +11751,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-030A",
             description: "Program: Mariner-69",
             rawDescription: "ag:nasa,jpl;fam:Mariner-69;m:381kg;dim:5.79x5.79x3.35m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner6-7.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11803,7 +11803,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 2M (M-69)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m69.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm69.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11823,7 +11823,7 @@ window.ATLAS_DATA = {
             cosparId: "MARS69A",
             description: "Program: 2M (M-69)",
             rawDescription: "ag:lav,iki;fam:2M (M-69);m:4850kg;dim:7.0x2.5x4.8m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m69.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -11875,7 +11875,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 2M (M-69)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m69.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm69.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -11895,7 +11895,7 @@ window.ATLAS_DATA = {
             cosparId: "MARS69B",
             description: "Program: 2M (M-69)",
             rawDescription: "ag:lav,iki;fam:2M (M-69);m:4850kg;dim:7.0x2.5x4.8m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m69.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -12031,7 +12031,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo10/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12054,7 +12054,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-043A;1969-043B",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;m:28834kg,13941kg;dim:4.3x4.1x16.8m",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo10.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -12106,7 +12106,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12129,7 +12129,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-8-5",
             rawDescription: "ag:lav,iki;fam:E-8-5;m:5725kg;dim:3.3x3.1x3.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -12178,7 +12178,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: N-1 · Program: 7K-L1S",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1s.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12201,7 +12201,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 7K-L1S",
             rawDescription: "ag:tsk;fam:7K-L1S;m:~5900kg;dim:2.9x2.9x7.4m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1s.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -12316,7 +12316,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5 · First sample return attempt",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12339,7 +12339,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-058A",
             description: "Program: E-8-5 · First sample return attempt",
             rawDescription: "ag:lav,iki;fam:E-8-5;m:5667kg;dim:3.3x3.1x3.0m;First sample return attempt",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -12573,7 +12573,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo · First crewed lunar lander · First lunar sample return",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo11/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12602,7 +12602,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-059A;1969-059B;1969-059C",
             description: "Program: Apollo · First crewed lunar lander · First lunar sample return",
             rawDescription: "ag:nasa;fam:Apollo;First crewed lunar lander;First lunar sample return;m:28801kg,15065kg;dim:4.3x4.1x16.8m",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo11.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -12712,7 +12712,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1 · Carried Turtles",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12735,7 +12735,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-067A",
             description: "Program: 7K-L1 · Carried Turtles",
             rawDescription: "ag:tsk;fam:7K-L1;Carried Turtles;m:5680kg;m0:4980kg;dim:9.8x5.3x2.5m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -12798,7 +12798,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta L · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer6-9.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer6QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12821,7 +12821,7 @@ window.ATLAS_DATA = {
             cosparId: "PIONE",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,arc;fam:Pioneer;m:147kg;dim:4.5x4.5x2.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer6-9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -12885,7 +12885,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85.png",
         sourceUrl: "https://www.astronautix.com/craft/lunaye85.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12905,7 +12905,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-080A",
             description: "Program: E-8-5",
             rawDescription: "ag:lav,iki;fam:E-8-5;m:5725kg;dim:3.3x3.1x3.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -12969,7 +12969,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85.png",
         sourceUrl: "https://www.astronautix.com/craft/lunaye85.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -12989,7 +12989,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-092A",
             description: "Program: E-8-5",
             rawDescription: "ag:lav,iki;fam:E-8-5;m:5725kg;dim:3.3x3.1x3.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -13228,7 +13228,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo12/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -13257,7 +13257,7 @@ window.ATLAS_DATA = {
             cosparId: "1969-099A;1969-099B;1969-099C",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;m:28790kg,15116kg;dim:4.3x4.1x16.8m",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo12.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -13320,7 +13320,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -13343,7 +13343,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-8-5",
             rawDescription: "ag:lav,iki;fam:E-8-5;m:5725kg;dim:3.3x3.1x3.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -13471,7 +13471,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo13/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -13497,7 +13497,7 @@ window.ATLAS_DATA = {
             cosparId: "1970-029A;1970-029B;1970-029C",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;Human Altitude Record:400171km;m:28945kg,15196kg;dim:4.3x4.1x16.8m",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo13.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -13617,7 +13617,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3V (V-70) · First Venus lander",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-3v.png",
         sourceUrl: "https://www.russianspaceweb.com/venera7.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -13643,7 +13643,7 @@ window.ATLAS_DATA = {
             cosparId: "1970-060A",
             description: "Program: 3V (V-70) · First Venus lander",
             rawDescription: "ag:lav,iki;fam:3V (V-70);First Venus lander;m:1180kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3v.png" ]
         }, {
             name: "Venera 7 Lander",
             rawNames: "{Venera 7 Lander}",
@@ -13654,7 +13654,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:495kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3vp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -13718,7 +13718,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-L · Program: 3V (V-70)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-3v.png",
         sourceUrl: "https://www.astronautix.com/craft/ven3vv70.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -13741,7 +13741,7 @@ window.ATLAS_DATA = {
             cosparId: "1970-065A",
             description: "Program: 3V (V-70)",
             rawDescription: "ag:lav,iki;fam:3V (V-70);m:~1200kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3v.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -13884,7 +13884,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5 · First robotic sample return",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -13910,7 +13910,7 @@ window.ATLAS_DATA = {
             cosparId: "1970-072A",
             description: "Program: E-8-5 · First robotic sample return",
             rawDescription: "ag:lav,iki;fam:E-8-5;First robotic sample return;m:5725kg;m0:1880kg;dim:3.3x3.1x3.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85.png" ]
         }, {
             name: "Luna 16 Sample Return Capsule",
             rawNames: "{Luna 16 Sample Return Capsule}",
@@ -13921,7 +13921,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:34kg;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85-src.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -14020,7 +14020,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 7K-L1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-l1.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -14046,7 +14046,7 @@ window.ATLAS_DATA = {
             cosparId: "1970-088A",
             description: "Program: 7K-L1",
             rawDescription: "ag:tsk;fam:7K-L1;m:5680kg;m0:4980kg;dim:9.8x5.3x2.5m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-l1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -14167,7 +14167,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8 · First lunar rover",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunokhod.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -14193,7 +14193,7 @@ window.ATLAS_DATA = {
             cosparId: "1970-095A",
             description: "Program: E-8 · First lunar rover",
             rawDescription: "ag:lav,iki;fam:E-8;First lunar rover;m:5600kg;m0:756kg;dim:4.4x2.2x1.9m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunokhod.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -14432,7 +14432,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo14/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -14461,7 +14461,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-008A;1971-008B;1971-008C",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;m:29229kg,15277kg;dim:4.3x4.1x16.8m;w:0.45",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo14.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -14524,7 +14524,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Mariner-71",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner9.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner89QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -14547,7 +14547,7 @@ window.ATLAS_DATA = {
             cosparId: "MARINH",
             description: "Program: Mariner-71",
             rawDescription: "ag:nasa,jpl;fam:Mariner-71;m:997.9kg;m0:658.8kg;dim:6.89x6.89x2.28m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -14611,7 +14611,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 3MS (M-71)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m71s.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm71.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -14631,7 +14631,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-042A",
             description: "Program: 3MS (M-71)",
             rawDescription: "ag:lav,iki;fam:3MS (M-71);m:~3400kg;dim:5.9x2.0x3.0m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m71s.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -14778,7 +14778,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 4M (M-71) · First Mars impact · First attempted Mars rover",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m71p.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm71.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -14798,7 +14798,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-045A",
             description: "Program: 4M (M-71)",
             rawDescription: "ag:lav,iki;fam:4M (M-71);m:4650kg;m0:2265kg;dim:5.9x2.0x4.1m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m71p.png" ]
         }, {
             name: "Mars 2 Lander",
             rawNames: "{Mars 2 Lander}",
@@ -14809,7 +14809,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-045D",
             description: "First Mars impact",
             rawDescription: "First Mars impact;m:1210kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m71p-dp.png" ]
         }, {
             name: "PROP-M",
             rawNames: "PROP-M:Terrain Evaluation Device-Mars",
@@ -14820,7 +14820,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "First attempted Mars rover",
             rawDescription: "First attempted Mars rover;m:4.3kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m71p-rv.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -14962,7 +14962,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 4M (M-71) · First soft landing on Mars",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m71p.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm71.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -14982,7 +14982,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-049A",
             description: "Program: 4M (M-71)",
             rawDescription: "ag:lav,iki;fam:4M (M-71);m:4650kg;m0:2265kg;dim:5.9x2.0x4.1m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m71p.png" ]
         }, {
             name: "Mars 3 Lander",
             rawNames: "{Mars 3 Lander}",
@@ -14993,7 +14993,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-049F",
             description: "First soft landing on Mars",
             rawDescription: "First soft landing on Mars;m:1210kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m71p-dp.png" ]
         }, {
             name: "PROP-M",
             rawNames: "PROP-M:Terrain Evaluation Device-Mars",
@@ -15004,7 +15004,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:4.3kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m71p-rv.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -15114,7 +15114,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Mariner-71 · First Mars orbiter",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner9.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner89QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -15140,7 +15140,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-051A",
             description: "Program: Mariner-71 · First Mars orbiter",
             rawDescription: "ag:nasa,jpl;fam:Mariner-71;First Mars orbiter;m:997.9kg;m0:658.8kg;dim:6.89x6.89x2.28m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner9.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -15407,7 +15407,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo · First crewed lunar rover",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo15/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -15436,7 +15436,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-063A;1971-063B;1971-063C",
             description: "Program: Apollo · First crewed lunar rover",
             rawDescription: "ag:nasa;fam:Apollo;First crewed lunar rover;m:30371kg,16434kg;dim:4.3x4.1x16.8m",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo15.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -15573,7 +15573,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -15596,7 +15596,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-073A",
             description: "Program: E-8-5",
             rawDescription: "ag:lav,iki;fam:E-8-5;m:5725kg;dim:3.3x3.1x3.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -15706,7 +15706,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8LS",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e8ls.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -15729,7 +15729,7 @@ window.ATLAS_DATA = {
             cosparId: "1971-081A",
             description: "Program: E-8LS",
             rawDescription: "ag:lav,iki;fam:E-8LS;m:5810kg;dim:3.3x3.2x2.3m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e8ls.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -15872,7 +15872,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85p.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -15895,7 +15895,7 @@ window.ATLAS_DATA = {
             cosparId: "1972-007A",
             description: "Program: E-8-5",
             rawDescription: "ag:lav,iki;fam:E-8-5;m:5725kg;dim:3.3x3.1x3.0m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85p.png" ]
         }, {
             name: "Luna 20 Sample Return Capsule",
             rawNames: "{Luna 20 Sample Return Capsule}",
@@ -15906,7 +15906,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:34kg;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85-src.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -16027,7 +16027,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3C Centaur-D · Program: Pioneer · First asteroid belt flythrough · First Jupiter flyby · First escape trajectory",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer10-11.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer10QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -16053,7 +16053,7 @@ window.ATLAS_DATA = {
             cosparId: "1972-012A",
             description: "Program: Pioneer · First asteroid belt flythrough · First Jupiter flyby",
             rawDescription: "ag:nasa,arc;fam:Pioneer;First asteroid belt flythrough;First Jupiter flyby;m:258kg;dim:8.0x5.0x2.02m;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer10-11.png" ]
         }, {
             name: "Pioneer plaque",
             rawNames: "{Pioneer plaque}",
@@ -16064,7 +16064,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "First escape trajectory",
             rawDescription: "First escape trajectory",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-plaque.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -16173,7 +16173,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-MVL · Program: 3V (V-72)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-3v.png",
         sourceUrl: "https://www.astronautix.com/craft/ven3vv72.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -16196,7 +16196,7 @@ window.ATLAS_DATA = {
             cosparId: "1972-021A",
             description: "Program: 3V (V-72)",
             rawDescription: "ag:lav,iki;fam:3V (V-72);m:1184kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3v.png" ]
         }, {
             name: "Venera 8 Lander",
             rawNames: "{Venera 8 Lander}",
@@ -16207,7 +16207,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:495kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3vp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -16271,7 +16271,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Molniya 8K78M/Blok-MVL · Program: 3V (V-72)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-3v.png",
         sourceUrl: "https://www.russianspaceweb.com/venera72_kosmos482.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -16297,7 +16297,7 @@ window.ATLAS_DATA = {
             cosparId: "1972-023A",
             description: "Program: 3V (V-72)",
             rawDescription: "ag:lav,iki;fam:3V (V-72);m:~1180kg;dim:4.0x1.4x3.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-3v.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -16552,7 +16552,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo16/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -16581,7 +16581,7 @@ window.ATLAS_DATA = {
             cosparId: "1972-031A;1972-031B;1972-031C",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;m:30354kg,16428kg;dim:4.3x4.1x16.8m;w:0.5",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo16.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -16652,7 +16652,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: N-1 · Program: 7K-LOK",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/7k-lok.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -16675,7 +16675,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: 7K-LOK",
             rawDescription: "ag:tsk;fam:7K-LOK;m:~7500kg;dim:2.9x2.9x10.1m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/7k-lok.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -16914,7 +16914,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Saturn V · Program: Apollo",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/apollo-csm-lm.png",
         sourceUrl: "https://spaceflight.nasa.gov/history/apollo/apollo17/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -16946,7 +16946,7 @@ window.ATLAS_DATA = {
             cosparId: "1972-096A;1972-096B;1972-096C",
             description: "Program: Apollo",
             rawDescription: "ag:nasa;fam:Apollo;m:30320kg,16448kg;dim:4.3x4.1x16.8m",
-            icons: [ "assets/placeholder.svg", "assets/placeholder.svg" ]
+            icons: [ "assets/probes/apollo-csm-lm.png", "assets/probes/apollo17.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -17067,7 +17067,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunokhod2.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -17093,7 +17093,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-001A",
             description: "Program: E-8",
             rawDescription: "ag:lav,iki;fam:E-8;m:5950kg;m0:836kg;;dim:4.4x2.2x1.9",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunokhod2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -17259,7 +17259,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3D Centaur-D1A · Program: Pioneer · First Saturn flyby",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer10-11.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer10QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -17285,7 +17285,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-019A",
             description: "Program: Pioneer · First Saturn flyby",
             rawDescription: "ag:nasa,arc;fam:Pioneer;First Saturn flyby;m:258.5kg;dim:8.0x5.0x2.02m;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer10-11.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -17307,7 +17307,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-plaque.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -17388,7 +17388,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta 1913 · Program: Explorer · Radio Astromony",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/rae-b.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Moon&MCode=Explorer_33",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -17408,7 +17408,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-039A",
             description: "Program: Explorer · Radio Astromony",
             rawDescription: "ag:nasa,gsfc;fam:Explorer;Radio Astromony;m:330.2kg;dim:458x258x37m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/rae-b.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -17518,7 +17518,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 3MS (M-73)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m73s.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm73.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -17538,7 +17538,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-047A",
             description: "Program: 3MS (M-73)",
             rawDescription: "ag:lav,iki;fam:3MS (M-73);m:3440kg;m0:2270kg;dim:5.9x2.0x3.0m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m73s.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -17631,7 +17631,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 3MS (M-73)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m73s.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm73.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -17651,7 +17651,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-049A",
             description: "Program: 3MS (M-73)",
             rawDescription: "ag:lav,iki;fam:3MS (M-73);m:3440kg;m0:2270kg;dim:5.9x2.0x3.0m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m73s.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -17790,7 +17790,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 3MP (M-73)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m73p.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm73.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -17810,7 +17810,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-052A",
             description: "Program: 3MP (M-73)",
             rawDescription: "ag:lav,iki;fam:3MP (M-73);m:3260kg;dim:5.9x2.0x4.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m73p.png" ]
         }, {
             name: "Mars 6 Lander",
             rawNames: "{Mars 6 Lander}",
@@ -17821,7 +17821,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:355kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m73l.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -17972,7 +17972,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 3MP (M-73)",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-m73p.png",
         sourceUrl: "https://www.astronautix.com/craft/marsm73.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -17992,7 +17992,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-053A",
             description: "Program: 3MP (M-73)",
             rawDescription: "ag:lav,iki;fam:3MP (M-73);m:3260kg;dim:5.9x2.0x4.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m73p.png" ]
         }, {
             name: "Mars 7 Lander",
             rawNames: "{Mars 7 Lander}",
@@ -18003,7 +18003,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:355kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-m73l.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -18163,7 +18163,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3D Centaur-D1A · Program: Mariner-73 · First gravity assist · First Mercury flyby · First Mercury flyby",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mariner10.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/mariner10QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -18189,7 +18189,7 @@ window.ATLAS_DATA = {
             cosparId: "1973-085A",
             description: "Program: Mariner-73 · First gravity assist · First Mercury flyby",
             rawDescription: "ag:nasa,jpl;fam:Mariner-73;First gravity assist;First Mercury flyby;m:502.9kg;dim:8.0x1.4x3.7m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mariner10.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -18322,7 +18322,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8LS",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e8ls.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -18345,7 +18345,7 @@ window.ATLAS_DATA = {
             cosparId: "1974-037A",
             description: "Program: E-8LS",
             rawDescription: "ag:lav,iki;fam:E-8LS;m:5835kg;dim:3.3x3.2x2.3m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e8ls.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -18455,7 +18455,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5M",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85m.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -18478,7 +18478,7 @@ window.ATLAS_DATA = {
             cosparId: "1974-084A",
             description: "Program: E-8-5M",
             rawDescription: "ag:lav,iki;fam:E-8-5M;m:5795kg;m0:4800kg;dim:3.3x3.1x3.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85m.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -18566,7 +18566,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan IIIE Centaur D1T",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/helios.png",
         sourceUrl: "https://www.mps.mpg.de/en/projekte/helios/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -18586,7 +18586,7 @@ window.ATLAS_DATA = {
             cosparId: "1974-097A",
             description: "",
             rawDescription: "ag:nasa,gsfc,dfvlr;m:370kg;dim:2.77x2.77x2.18m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/helios.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -18736,7 +18736,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 4V · First Venus orbiter · First images from the surface of Venus",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v1s.png",
         sourceUrl: "https://www.russianspaceweb.com/venera75.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -18762,7 +18762,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-050A",
             description: "Program: 4V · First Venus orbiter",
             rawDescription: "ag:lav,iki;fam:4V;First Venus orbiter;m:4936kg;dim:5.7x2.4x5.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1s.png" ]
         }, {
             name: "Venera 9 Lander",
             rawNames: "{Venera 9 Lander}",
@@ -18773,7 +18773,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-050D",
             description: "First images from the surface of Venus",
             rawDescription: "m:660kg;sc:0.75;First images from the surface of Venus",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -18923,7 +18923,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: 4V",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v1s.png",
         sourceUrl: "https://www.russianspaceweb.com/venera75.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -18949,7 +18949,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-054A",
             description: "Program: 4V",
             rawDescription: "ag:lav,iki;fam:4V;m:5033kg;dim:5.7x2.4x5.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1s.png" ]
         }, {
             name: "Venera 10 Lander",
             rawNames: "{Venera 10 Lander}",
@@ -18960,7 +18960,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-054D",
             description: "",
             rawDescription: "sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -19149,7 +19149,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan IIIE Centaur D1T · Program: Viking · First images and soil analysis from Mars surface",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/viking-o.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/viking.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -19181,7 +19181,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-075A",
             description: "Program: Viking",
             rawDescription: "ag:nasa,jpl;fam:Viking;m:3527kg;dim:9.75x9.75x3.29m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/viking-o.png" ]
         }, {
             name: "Viking 1 Lander",
             rawNames: "{Viking 1 Lander}",
@@ -19192,7 +19192,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-075C",
             description: "First images and soil analysis from Mars surface",
             rawDescription: "m:First successful Mars lander;First images and soil analysis from Mars surface",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/viking-l.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -19398,7 +19398,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan IIIE Centaur D1T · Program: Viking",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/viking-o.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/viking.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -19430,7 +19430,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-083A",
             description: "Program: Viking",
             rawDescription: "ag:nasa,jpl;fam:Viking;m:3527kg;dim:9.75x9.75x3.29m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/viking-o.png" ]
         }, {
             name: "Viking 2 Lander",
             rawNames: "{Viking 2 Lander}",
@@ -19441,7 +19441,7 @@ window.ATLAS_DATA = {
             cosparId: "1975-083C",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/viking-l.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -19493,7 +19493,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5M",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85m.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/tent_launch.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -19516,7 +19516,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: E-8-5M",
             rawDescription: "ag:lav,iki;fam:E-8-5M;m:5795kg;dim:3.3x3.1x3.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85m.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -19601,7 +19601,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan IIIE Centaur D1T · First close solar approach",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/helios.png",
         sourceUrl: "https://www.mps.mpg.de/en/projekte/helios/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -19621,7 +19621,7 @@ window.ATLAS_DATA = {
             cosparId: "1976-003A",
             description: "First close solar approach",
             rawDescription: "ag:nasa,dfvlr;First close solar approach;m:370kg;dim:2.77x2.77x2.18m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/helios.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -19764,7 +19764,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D · Program: E-8-5M",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna-e85m.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -19790,7 +19790,7 @@ window.ATLAS_DATA = {
             cosparId: "1976-081A",
             description: "Program: E-8-5M",
             rawDescription: "ag:lav,iki;fam:E-8-5M;m:5795kg;m0:4800kg;dim:3.3x3.1x3.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85m.png" ]
         }, {
             name: "Luna 24 Sample Return Capsule",
             rawNames: "{Luna 24 Sample Return Capsule}",
@@ -19801,7 +19801,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:34kg;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna-e85-src.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -20086,7 +20086,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan IIIE Centaur D1T · Program: VGR77,Flagship · First Uranus flyby · First Neptune flyby",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/voyager1-2.png",
         sourceUrl: "https://voyager.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -20115,7 +20115,7 @@ window.ATLAS_DATA = {
             cosparId: "1977-076A",
             description: "Program: VGR77,Flagship",
             rawDescription: "ag:nasa,jpl;fam:VGR77,Flagship;m:2020kg;m0:808g;dim:7.6x3.7x4.7m;w:0.16",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/voyager1-2.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -20159,7 +20159,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/voyager-disk.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [ {
@@ -20384,7 +20384,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan IIIE Centaur D1T · Program: VGR77,Flagship · Farthest human-made object · First probe in interstellar space",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/voyager1-2.png",
         sourceUrl: "https://voyager.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -20413,7 +20413,7 @@ window.ATLAS_DATA = {
             cosparId: "1977-084A",
             description: "Program: VGR77,Flagship",
             rawDescription: "ag:nasa,jpl;fam:VGR77,Flagship;m:2080kg;m0:808g;dim:7.6x3.7x4.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/voyager1-2.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -20435,7 +20435,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Farthest human-made object · First probe in interstellar space",
             rawDescription: "Farthest human-made object;First probe in interstellar space",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/voyager-disk.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -20545,7 +20545,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3D Centaur-D1AR · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-venus-o.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer12QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -20571,7 +20571,7 @@ window.ATLAS_DATA = {
             cosparId: "1978-051A",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,arc;fam:Pioneer;m:582kg;m0:370kg;dim:7.3x4.0x2.0m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-venus-o.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -20788,7 +20788,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas-SLV3D Centaur-D1AR · Program: Pioneer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/pioneer-venus-p.png",
         sourceUrl: "https://space.jpl.nasa.gov/msl/QuickLooks/pioneer13QL.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -20814,7 +20814,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: Pioneer",
             rawDescription: "ag:nasa,arc;fam:Pioneer;m:904kg;dim:2.5x2.5x2.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/pioneer-venus-p.png" ]
         }, {
             name: "Pioneer Venus Bus",
             rawNames: "{Pioneer Venus Bus}",
@@ -21138,7 +21138,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta 2914 · Program: Explorer · First L1 halo orbiter · First comet tail flythrough",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/isee3.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?MCode=ISEEICE",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -21167,7 +21167,7 @@ window.ATLAS_DATA = {
             cosparId: "1978-079A",
             description: "Program: Explorer · First L1 halo orbiter",
             rawDescription: "ag:nasa,gsfc;fam:Explorer;First L1 halo orbiter;m:479kg;dim:91x91x14m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/isee3.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -21178,7 +21178,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "First comet tail flythrough",
             rawDescription: "First comet tail flythrough",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/isee3-reboot.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -21328,7 +21328,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 4V",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v1s.png",
         sourceUrl: "https://www.astronautix.com/craft/venra4v1.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -21351,7 +21351,7 @@ window.ATLAS_DATA = {
             cosparId: "1978-084A",
             description: "Program: 4V",
             rawDescription: "ag:lav,iki;fam:4V;m:4447kg;dim:5.7x2.4x5.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1s.png" ]
         }, {
             name: "Venera 11 Lander",
             rawNames: "{Venera 11 Lander}",
@@ -21362,7 +21362,7 @@ window.ATLAS_DATA = {
             cosparId: "1978-084D",
             description: "",
             rawDescription: "sc:0.75;m:1645kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -21524,7 +21524,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 4V",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v1s.png",
         sourceUrl: "https://www.astronautix.com/craft/venra4v1.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -21547,7 +21547,7 @@ window.ATLAS_DATA = {
             cosparId: "1978-086A",
             description: "Program: 4V",
             rawDescription: "ag:lav,iki;fam:4V;m:4458kg;dim:5.7x2.4x5.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1s.png" ]
         }, {
             name: "Venera 12 Lander",
             rawNames: "{Venera 12 Lander}",
@@ -21558,7 +21558,7 @@ window.ATLAS_DATA = {
             cosparId: "1978-086C",
             description: "",
             rawDescription: "sc:0.75;m:1645kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1p.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -21708,7 +21708,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 4V · First Venus soil analysis",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v1s.png",
         sourceUrl: "https://www.astronautix.com/craft/venra4v1.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -21731,7 +21731,7 @@ window.ATLAS_DATA = {
             cosparId: "1981-106A",
             description: "Program: 4V",
             rawDescription: "ag:lav,iki;fam:4V;m:4398kg;dim:5.7x2.4x5.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1s.png" ]
         }, {
             name: "Venera 13 Lander",
             rawNames: "{Venera 13 Lander}",
@@ -21742,7 +21742,7 @@ window.ATLAS_DATA = {
             cosparId: "1981-106D",
             description: "First Venus soil analysis",
             rawDescription: "sc:0.75;First Venus soil analysis",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1mp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -21892,7 +21892,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 4V",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v1s.png",
         sourceUrl: "https://www.astronautix.com/craft/venra4v1.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -21915,7 +21915,7 @@ window.ATLAS_DATA = {
             cosparId: "1981-110A",
             description: "Program: 4V",
             rawDescription: "ag:lav,iki;fam:4V;m:4395kg;dim:5.7x2.4x5.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1s.png" ]
         }, {
             name: "Venera 14 Lander",
             rawNames: "{Venera 14 Lander}",
@@ -21926,7 +21926,7 @@ window.ATLAS_DATA = {
             cosparId: "1981-110D",
             description: "",
             rawDescription: "sc:0.75;m:1634kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v1mp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -22036,7 +22036,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 4V · First radar cartography of Venus",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v-2.png",
         sourceUrl: "https://www.astronautix.com/craft/venra4v2.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -22059,7 +22059,7 @@ window.ATLAS_DATA = {
             cosparId: "1983-053A",
             description: "Program: 4V · First radar cartography of Venus",
             rawDescription: "ag:lav,iki;fam:4V;m:5250kg;dim:5.7x2.4x5.0m;First radar cartography of Venus",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v-2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -22169,7 +22169,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 4V",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-4v-2.png",
         sourceUrl: "https://www.astronautix.com/craft/venra4v2.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -22192,7 +22192,7 @@ window.ATLAS_DATA = {
             cosparId: "1983-054A",
             description: "Program: 4V",
             rawDescription: "ag:lav,iki;fam:4V;m:5300kg;dim:5.7x2.4x5.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-4v-2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -22375,7 +22375,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 5VK · First distant comet flyby · First Venus baloon probe",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/vega.png",
         sourceUrl: "https://arc.iki.rssi.ru/IPL/vega.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -22401,7 +22401,7 @@ window.ATLAS_DATA = {
             cosparId: "1984-125A",
             description: "Program: 5VK · First distant comet flyby",
             rawDescription: "ag:lav,iki;fam:5VK;m:4924kg;dim:8.4x2.4x5.1m;sc:0.75;First distant comet flyby",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vega.png" ]
         }, {
             name: "Vega 1 Lander",
             rawNames: "{Vega 1 Lander}",
@@ -22412,7 +22412,7 @@ window.ATLAS_DATA = {
             cosparId: "1984-125E",
             description: "",
             rawDescription: "m:716kg;sc:0.65",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vega-l.png" ]
         }, {
             name: "Vega 1 Baloon Probe",
             rawNames: "{Vega 1 Baloon Probe}",
@@ -22423,7 +22423,7 @@ window.ATLAS_DATA = {
             cosparId: "1984-125F",
             description: "First Venus baloon probe",
             rawDescription: "m:122kg;sc:0.3;First Venus baloon probe",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vega-b.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -22606,7 +22606,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D1 · Program: 5VK",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/vega.png",
         sourceUrl: "https://arc.iki.rssi.ru/IPL/vega.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -22632,7 +22632,7 @@ window.ATLAS_DATA = {
             cosparId: "1984-128A",
             description: "Program: 5VK",
             rawDescription: "ag:lav,iki;fam:5VK;m:4926kg;dim:8.4x2.4x5.1m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vega.png" ]
         }, {
             name: "Vega 2 Lander",
             rawNames: "{Vega 2 Lander}",
@@ -22643,7 +22643,7 @@ window.ATLAS_DATA = {
             cosparId: "1984-128E",
             description: "",
             rawDescription: "m:716kg;sc:0.65",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vega-l.png" ]
         }, {
             name: "Vega 2 Baloon Probe",
             rawNames: "{Vega 2 Baloon Probe}",
@@ -22654,7 +22654,7 @@ window.ATLAS_DATA = {
             cosparId: "1984-128F",
             description: "",
             rawDescription: "m:122kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vega-b.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -22807,7 +22807,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: M-3SII",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/sakigake.png",
         sourceUrl: "https://www.isas.jaxa.jp/e/enterp/missions/sakigake.shtml",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -22830,7 +22830,7 @@ window.ATLAS_DATA = {
             cosparId: "1985-001A",
             description: "",
             rawDescription: "ag:isas;m:138.1kg;dim:1.4x1.4x1.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/sakigake.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -22966,7 +22966,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 1 · First Earth gravity assist · First close comet flyby",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/giotto.png",
         sourceUrl: "https://www.esa.int/Our_Activities/Space_Science/Giotto_overview",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -22995,7 +22995,7 @@ window.ATLAS_DATA = {
             cosparId: "1985-056A",
             description: "First Earth gravity assist · First close comet flyby",
             rawDescription: "ag:esa;First Earth gravity assist;First close comet flyby;m:960kg;dim:1.85x1.85x2.85m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/giotto.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -23085,7 +23085,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: M-3SII",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/susei.png",
         sourceUrl: "https://www.isas.jaxa.jp/e/enterp/missions/suisei.shtml",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -23108,7 +23108,7 @@ window.ATLAS_DATA = {
             cosparId: "1985-073A",
             description: "",
             rawDescription: "ag:isas;m:139.5kg;dim:1.4x1.4x1.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/susei.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -23188,7 +23188,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D2 · Program: UMVL",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/fobos1.png",
         sourceUrl: "https://arc.iki.rssi.ru/IPL/phobos.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -23214,7 +23214,7 @@ window.ATLAS_DATA = {
             cosparId: "1988-058A",
             description: "Program: UMVL",
             rawDescription: "ag:lav,iki;fam:UMVL;m:5500kg;dim:7.5x2.4x2.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/fobos1.png" ]
         }, {
             name: "DAS",
             rawNames: "DAS:Long-duration Automatic Probe",
@@ -23377,7 +23377,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D2 · Program: UMVL",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/fobos2.png",
         sourceUrl: "https://arc.iki.rssi.ru/IPL/phobos.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -23403,7 +23403,7 @@ window.ATLAS_DATA = {
             cosparId: "1988-059A",
             description: "Program: UMVL",
             rawDescription: "ag:lav,iki;fam:UMVL;m:5500kg;dim:7.5x2.4x2.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/fobos2.png" ]
         }, {
             name: "PROP-F",
             rawNames: "PROP-F:Terrain Evaluation Device-Phobos",
@@ -23414,7 +23414,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/fobos-hp.png" ]
         }, {
             name: "DAS",
             rawNames: "DAS:Long-duration Automatic Probe",
@@ -23564,7 +23564,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: STS-30 Atlantis/IUS · Full radar mapping of Venus · First aerobraking test",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/magellan.png",
         sourceUrl: "https://www2.jpl.nasa.gov/magellan/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -23593,7 +23593,7 @@ window.ATLAS_DATA = {
             cosparId: "1989-033B",
             description: "Full radar mapping of Venus · First aerobraking test",
             rawDescription: "ag:nasa,jpl;Full radar mapping of Venus;First aerobraking test;m:3445kg;dim:9.2x3.7x6.4m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/magellan.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -23889,7 +23889,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: STS-34 Atlantis/IUS · First asteroid flyby · Program: Flagship · First Jupiter orbiter · First Jupiter atmospheric entry",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/galileo.png",
         sourceUrl: "https://solarsystem.nasa.gov/galileo/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -23935,7 +23935,7 @@ window.ATLAS_DATA = {
             cosparId: "1989-084B",
             description: "Program: Flagship · First Jupiter orbiter",
             rawDescription: "ag:nasa;fam:Flagship;First Jupiter orbiter;m:2223kg;dim:10.9x4.6x9.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/galileo.png" ]
         }, {
             name: "Galileo Descent Module",
             rawNames: "{Galileo Descent Module}",
@@ -23946,7 +23946,7 @@ window.ATLAS_DATA = {
             cosparId: "1989-084E",
             description: "First Jupiter atmospheric entry",
             rawDescription: "First Jupiter atmospheric entry;m:339kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/galileo-dp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -24146,7 +24146,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: M-3SII · First aerobraking maneuver",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/hiten.png",
         sourceUrl: "https://www.isas.jaxa.jp/e/enterp/missions/hiten.shtml",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -24166,7 +24166,7 @@ window.ATLAS_DATA = {
             cosparId: "1990-007A",
             description: "First aerobraking maneuver",
             rawDescription: "ag:isas;First aerobraking maneuver;m:197.4kg;dim:1.4x1.4x1.2m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hiten.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -24188,7 +24188,7 @@ window.ATLAS_DATA = {
             cosparId: "1990-007B",
             description: "",
             rawDescription: "sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hiten-op.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -24424,7 +24424,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: STS-41 Discovery/IUS/PAM-S · First solar polar orbiter",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ulysses.png",
         sourceUrl: "https://www.esa.int/Our_Activities/Space_Science/Ulysses_overview",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -24453,7 +24453,7 @@ window.ATLAS_DATA = {
             cosparId: "1990-090B",
             description: "First solar polar orbiter",
             rawDescription: "ag:nasa,jpl,esa;First solar polar orbiter;m:371kg;dim:72x10.5x8m;sc:0.5;w:0.89",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ulysses.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -24552,7 +24552,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan III/TOS",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/marsobserver.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?MCode=MarsObserver",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -24572,7 +24572,7 @@ window.ATLAS_DATA = {
             cosparId: "1992-063A",
             description: "",
             rawDescription: "ag:nasa,jpl;m:2573kg;dim:14.1x5.2x7.6m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/marsobserver.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -24713,7 +24713,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan IIG",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/clementine.png",
         sourceUrl: "https://nssdc.gsfc.nasa.gov/planetary/clementine.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -24742,7 +24742,7 @@ window.ATLAS_DATA = {
             cosparId: "1994-004A",
             description: "",
             rawDescription: "ag:nasa,usn,bmdo;m:424kg;m0:227kg;dim:2.8x1.14x1.88m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/clementine.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -24892,7 +24892,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925-10 · Solar Wind Monitor",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/wind.png",
         sourceUrl: "https://wind.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -24915,7 +24915,7 @@ window.ATLAS_DATA = {
             cosparId: "1994-071A",
             description: "Solar Wind Monitor",
             rawDescription: "ag:nasa,gsfc;Solar Wind Monitor;m:1250kg;dim:100x15x12m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/wind.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -25051,7 +25051,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas IIAS · Heliophysics Observatory",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/soho.png",
         sourceUrl: "https://sohowww.nascom.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -25077,7 +25077,7 @@ window.ATLAS_DATA = {
             cosparId: "1995-065A",
             description: "Heliophysics Observatory",
             rawDescription: "ag:nasa,gsfc,esa;m:1864kg;m0:610kg;dim:9.5x2.7x4.3m;sc:0.75;Heliophysics Observatory",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/soho.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -25278,7 +25278,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925-8 · Program: Discovery · First asteroid orbiter · First asteroid lander",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/near.png",
         sourceUrl: "https://near.jhuapl.edu/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -25298,7 +25298,7 @@ window.ATLAS_DATA = {
             cosparId: "1996-008A",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,gsfc,apl;fam:Discovery;m:805kg;dim:5.4x5.4x1.8m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/near.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -25442,7 +25442,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925 · Program: Mars Surveyor · First use of aerobraking to achieve science orbit",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mgs.png",
         sourceUrl: "https://mars.jpl.nasa.gov/mgs/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -25468,7 +25468,7 @@ window.ATLAS_DATA = {
             cosparId: "1996-062A",
             description: "Program: Mars Surveyor · First use of aerobraking to achieve science orbit",
             rawDescription: "ag:nasa,jpl;fam:Mars Surveyor;m:1062.1kg;dim:10.2x1.2x5.9m;sc:0.75;First use of aerobraking to achieve science orbit",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mgs.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -25540,7 +25540,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-K/Blok-D2 · Program: UMVL",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars96.png",
         sourceUrl: "https://www.iki.rssi.ru/mars96/mars96hp.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -25569,7 +25569,7 @@ window.ATLAS_DATA = {
             cosparId: "1996-064A",
             description: "Program: UMVL",
             rawDescription: "ag:rsf,iki;fam:UMVL;m:6200kg;dim:7.5x2.4x2.5m;sc:0.9",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars96.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -25700,7 +25700,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925 · Program: Discovery · First successful Mars rover",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/marspf.png",
         sourceUrl: "https://mars.nasa.gov/MPF/index1.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -25726,7 +25726,7 @@ window.ATLAS_DATA = {
             cosparId: "1996-068A",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,jpl;fam:Discovery;m:870kg;m0:570kg;dim:3.5x3.0x1.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/marspf.png" ]
         }, {
             name: "Sojourner",
             rawNames: "Sojourner",
@@ -25737,7 +25737,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "First successful Mars rover",
             rawDescription: "First successful Mars rover;m:16kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/sojourner.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -25845,7 +25845,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7920-8 · Program: Explorer · Observation of Energetic Particles",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ace.png",
         sourceUrl: "https://science.nasa.gov/missions/ace",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -25868,7 +25868,7 @@ window.ATLAS_DATA = {
             cosparId: "1997-045A",
             description: "Program: Explorer · Observation of Energetic Particles",
             rawDescription: "ag:nasa,gsfc,apl;fam:Explorer;Observation of Energetic Particles;m:785kg;m0:596kg;dim:8.3x8.3x1.0m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ace.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -26195,7 +26195,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Titan 401B Centaur T · Program: Flagship · First Saturn orbiter · First Titan lander",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/cassini2.png",
         sourceUrl: "https://saturn.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -26261,7 +26261,7 @@ window.ATLAS_DATA = {
             cosparId: "1997-061A",
             description: "Program: Flagship · First Saturn orbiter",
             rawDescription: "ag:nasa,jpl,asi;fam:Flagship;First Saturn orbiter;m:5655kg;m0:2523kg;dim:14.0x4.0x6.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/cassini2.png" ]
         }, {
             name: "Huygens",
             rawNames: "Huygens",
@@ -26272,7 +26272,7 @@ window.ATLAS_DATA = {
             cosparId: "1997-061C",
             description: "First Titan lander",
             rawDescription: "ag:esa;First Titan lander;m:319kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/huygens.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -26409,7 +26409,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton K/Blok-DM3 · Hughes",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/asiasat3.png",
         sourceUrl: "https://solarsystem.nasa.gov/missions/profile.cfm?MCode=Asiasat",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -26429,7 +26429,7 @@ window.ATLAS_DATA = {
             cosparId: "1997-086A",
             description: "Hughes",
             rawDescription: "ag:Asiasat;Hughes;m:3465kg;dim:26.2x10.0x4.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/asiasat3.png" ]
         }, {
             name: "PAS-22",
             rawNames: "PAS-22",
@@ -26543,7 +26543,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Athena 2 · Program: Discovery · Carried remains of Eugene Shoemaker",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunar-prospector.png",
         sourceUrl: "https://lunar.arc.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -26566,7 +26566,7 @@ window.ATLAS_DATA = {
             cosparId: "1998-001A",
             description: "Program: Discovery · Carried remains of Eugene Shoemaker",
             rawDescription: "ag:nasa,arc;fam:Discovery;Carried remains of Eugene Shoemaker;m:300kg;m0:126kg;dim:5.0x5.0x2.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunar-prospector.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -26770,7 +26770,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: M-V",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/nozomi.png",
         sourceUrl: "https://www.isas.ac.jp/e/enterp/missions/nozomi/index.shtml",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -26790,7 +26790,7 @@ window.ATLAS_DATA = {
             cosparId: "1998-041A",
             description: "",
             rawDescription: "ag:isas;m:536kg;m0:258kg;dim:8.6x7.6x1m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/nozomi.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -26904,7 +26904,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7326-9.5 · First use of ion propulsion · 11.75x2.1x2.5m · First spacecraft to encounter an asteroid and a comet",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ds1.png",
         sourceUrl: "https://nmp.jpl.nasa.gov/ds1/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -26924,7 +26924,7 @@ window.ATLAS_DATA = {
             cosparId: "1998-061A",
             description: "First use of ion propulsion · 11.75x2.1x2.5m",
             rawDescription: "ag:nasa,jpl;First use of ion propulsion;m:486.3kg;m0:373.kg;11.75x2.1x2.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ds1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -27016,7 +27016,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7425-9.5 · Program: Mars Surveyor",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mco.png",
         sourceUrl: "https://mpfwww.jpl.nasa.gov/msp98/orbiter/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -27036,7 +27036,7 @@ window.ATLAS_DATA = {
             cosparId: "1998-073A",
             description: "Program: Mars Surveyor",
             rawDescription: "ag:nasa,jpl;fam:Mars Surveyor;m:629kg;m0:338kg;dim:5.5x4x3.8m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mco.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -27138,7 +27138,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7425-9.5 · Program: Mars Surveyor · 3.5kg",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mpl.png",
         sourceUrl: "https://www.marspolarlander.com/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -27158,7 +27158,7 @@ window.ATLAS_DATA = {
             cosparId: "1999-001A",
             description: "Program: Mars Surveyor",
             rawDescription: "ag:nasa,jpl;fam:Mars Surveyor;m:583kg;m0:290kg;dim:3.6x2.4x2.2m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mpl.png" ]
         }, {
             name: "DS2",
             rawNames: "DS2:Deep Space 2;Scott & Amundsen",
@@ -27169,7 +27169,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "3.5kg",
             rawDescription: "3.5kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ds2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -27407,7 +27407,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7426-9.5 · Program: Discovery · First cometary coma sample return",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/stardust.png",
         sourceUrl: "https://stardust.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -27433,7 +27433,7 @@ window.ATLAS_DATA = {
             cosparId: "1999-003A",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,jpl;fam:Discovery;m:385kg;m0:300kg;dim:4.8x2.0x0.8m;w:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/stardust.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -27444,7 +27444,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "First cometary coma sample return",
             rawDescription: "First cometary coma sample return;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/stardust-srp.png" ]
         }, {
             name: "NExT",
             rawNames: "NExT:New Exploration of Tempel 1",
@@ -27612,7 +27612,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7425-9.5",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-odyssey.png",
         sourceUrl: "https://mars.jpl.nasa.gov/odyssey/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -27638,7 +27638,7 @@ window.ATLAS_DATA = {
             cosparId: "2001-014A",
             description: "",
             rawDescription: "ag:nasa,jpl;m:725kg;m0:376.3kg;dim:7.6x5.5x3.8m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-odyssey.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -27711,7 +27711,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7425-10",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/wmap.png",
         sourceUrl: "https://map.gsfc.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -27731,7 +27731,7 @@ window.ATLAS_DATA = {
             cosparId: "2001-027A",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/wmap.png" ]
         } ],
         operationalStatus: "ended",
         orbitPoint: "L2",
@@ -27947,7 +27947,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7326-9.5 · Program: Discovery · First return to Earth from beyond lunar orbit · First solar wind sample return",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/genesis.png",
         sourceUrl: "https://genesismission.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -27970,7 +27970,7 @@ window.ATLAS_DATA = {
             cosparId: "2001-034A",
             description: "Program: Discovery · First return to Earth from beyond lunar orbit",
             rawDescription: "ag:nasa,gsfc;fam:Discovery;m:636kg;m0:494kg;dim:6.8x1.5x1.3m;sc:0.5;w:0.9;First return to Earth from beyond lunar orbit",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/genesis.png" ]
         }, {
             name: "Genesis Sample Return Capsule",
             rawNames: "{Genesis Sample Return Capsule}",
@@ -27981,7 +27981,7 @@ window.ATLAS_DATA = {
             cosparId: "2001-034D",
             description: "First solar wind sample return",
             rawDescription: "First solar wind sample return;m:205kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/genesis-src.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -28048,7 +28048,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7425-9.5 · Program: Discovery",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/contour.png",
         sourceUrl: "https://discovery.nasa.gov/contour.cfml",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -28071,7 +28071,7 @@ window.ATLAS_DATA = {
             cosparId: "2002-034A",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,gsfc,apl;fam:Discovery;m:775kg;m0:328kg;dim:1.8x1.8x2.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/contour.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -28293,7 +28293,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: M-V · First asteroid sample return",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/hayabusa.png",
         sourceUrl: "https://www.jaxa.jp/projects/sat/muses_c/index_e.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -28316,7 +28316,7 @@ window.ATLAS_DATA = {
             cosparId: "2003-019A",
             description: "First asteroid sample return",
             rawDescription: "ag:isas;First asteroid sample return;m:530kg;m0:415kg;dim:6.0x4.2x3.1m;sc:0.75;w:0.8",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hayabusa.png" ]
         }, {
             name: "Minerva",
             rawNames: "Minerva:Micro/Nano Experimental Robot Vehicle for Asteroid",
@@ -28338,7 +28338,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:20kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hayabusa-srp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -28570,7 +28570,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Soyuz-FG/Fregat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars-express.png",
         sourceUrl: "https://www.esa.int/Our_Activities/Space_Science/Mars_Express",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -28605,7 +28605,7 @@ window.ATLAS_DATA = {
             cosparId: "2003-022A",
             description: "",
             rawDescription: "ag:esa;m:1123kg;m0:637kg;dim:12x1.8x1.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars-express.png" ]
         }, {
             name: "Beagle 2",
             rawNames: "Beagle 2",
@@ -28616,7 +28616,7 @@ window.ATLAS_DATA = {
             cosparId: "2003-022C",
             description: "",
             rawDescription: "ag:esa;m:69kg;m0:33.2kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/beagle.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -28801,7 +28801,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925-9.5 · Program: MER",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mer.png",
         sourceUrl: "https://marsrovers.jpl.nasa.gov/home/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -28830,7 +28830,7 @@ window.ATLAS_DATA = {
             cosparId: "2003-027A",
             description: "Program: MER",
             rawDescription: "ag:nasa,jpl;fam:MER;m:1062kg;m0:174kg;dim:2.3x1.6x1.5m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mer.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -29034,7 +29034,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925H-9.5 · Program: MER",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mer.png",
         sourceUrl: "https://marsrovers.jpl.nasa.gov/home/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -29066,7 +29066,7 @@ window.ATLAS_DATA = {
             cosparId: "2003-032A",
             description: "Program: MER",
             rawDescription: "ag:nasa,jpl;fam:MER;m:1062kg;m0:174kg;dim:2.3x1.6x1.5m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mer.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -29229,7 +29229,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 5G",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/smart1.png",
         sourceUrl: "https://www.esa.int/Our_Activities/Space_Science/SMART-1",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -29255,7 +29255,7 @@ window.ATLAS_DATA = {
             cosparId: "2003-043C",
             description: "",
             rawDescription: "ag:esa;m:366.5kg;m0:255kg;dim:14x1.0x1.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/smart1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -29627,7 +29627,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "ESA mission completion verified 2026-10-20",
         description: "Launch vehicle: Ariane 5G+ · First comet orbiter · First comet landing",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/rosetta.png",
         sourceUrl: "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Mission_complete_Rosetta_s_journey_ends_in_daring_descent_to_comet",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -29662,7 +29662,7 @@ window.ATLAS_DATA = {
             cosparId: "2004-006A",
             description: "",
             rawDescription: "ag:esa;m:3000kg;m0:1330kg;dim:32x2.8x4.4m;sc:1;w:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/rosetta.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -29684,7 +29684,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "First comet landing",
             rawDescription: "sc:0.75;m:100kg;First comet landing",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/philae.png" ]
         } ],
         operationalStatus: "ended",
         statusDerivation: {
@@ -29922,7 +29922,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925H-9.5 · Program: Discovery · First Mercury orbiter",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/messenger.png",
         sourceUrl: "https://messenger.jhuapl.edu/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -29951,7 +29951,7 @@ window.ATLAS_DATA = {
             cosparId: "2004-030A",
             description: "Program: Discovery · First Mercury orbiter",
             rawDescription: "ag:nasa,gsfc,apl;fam:Discovery;First Mercury orbiter;m:1093kg;m0:485.2kg;dim:6.0x5.0x2.5m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/messenger.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -30200,7 +30200,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7425-9.5 · Program: Discovery · First comet impact",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/deep-impact.png",
         sourceUrl: "https://deepimpact.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -30223,7 +30223,7 @@ window.ATLAS_DATA = {
             cosparId: "2005-001A",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,jpl;fam:Discovery;m:650kg;dim:3.2x1.7x2.3m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/deep-impact.png" ]
         }, {
             name: "DII",
             rawNames: "DII:Deep Impact Impactor",
@@ -30234,7 +30234,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "First comet impact",
             rawDescription: "First comet impact;sc:0.5;m:370kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/dii.png" ]
         }, {
             name: "EPOXI",
             rawNames: "EPOXI",
@@ -30402,7 +30402,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 401",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mro.png",
         sourceUrl: "https://mars.jpl.nasa.gov/mro/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -30428,7 +30428,7 @@ window.ATLAS_DATA = {
             cosparId: "2005-029A",
             description: "",
             rawDescription: "ag:nasa,jpl;m:2180kg;m0:1031kg;dim:12x2x6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mro.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -30576,7 +30576,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Soyuz-FG/Fregat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/vex.png",
         sourceUrl: "https://www.esa.int/Our_Activities/Space_Science/Venus_Express",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -30602,7 +30602,7 @@ window.ATLAS_DATA = {
             cosparId: "2005-045A",
             description: "",
             rawDescription: "ag:esa;m:1240kg;m0:670kg;dim:6.6x1.7x1.4m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vex.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -30884,7 +30884,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 551 · Program: New Frontiers · First Pluto flyby · First KBO flyby",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/new-horizons.png",
         sourceUrl: "https://pluto.jhuapl.edu",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -30910,7 +30910,7 @@ window.ATLAS_DATA = {
             cosparId: "2006-001A",
             description: "Program: New Frontiers",
             rawDescription: "ag:nasa,gsfc,apl;fam:New Frontiers;m:465kg;m0:385kg;dim:3.11x2.74x1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/new-horizons.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -31068,7 +31068,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925-10L · Program: stp · Heliophysics Observatory",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/stereo.png",
         sourceUrl: "https://stereo.gsfc.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -31094,7 +31094,7 @@ window.ATLAS_DATA = {
             cosparId: "2006-047A",
             description: "Program: stp · Heliophysics Observatory",
             rawDescription: "ag:nasa,gsfc,apl;m:620kg;dim:6.47x2.03x4.0m;fam:stp;Heliophysics Observatory",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/stereo.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -31260,7 +31260,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "NASA mission completion verified 2026-10-20",
         description: "Launch vehicle: Delta II 7925-10L · Program: stp · Heliophysics Observatory",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/stereo.png",
         sourceUrl: "https://science.nasa.gov/mission/stereo/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -31292,7 +31292,7 @@ window.ATLAS_DATA = {
             cosparId: "2006-047B",
             description: "Program: stp · Heliophysics Observatory",
             rawDescription: "ag:nasa,gsfc,apl;m:620kg;dim:6.47x2.03x4.0m;fam:stp;Heliophysics Observatory",
-            icons: [ "assets/placeholder.svg" ],
+            icons: [ "assets/probes/stereo.png" ],
             rawStatus: "o"
         } ],
         operationalStatus: "ended",
@@ -31476,7 +31476,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925-10C · Program: Explorer",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/artemis.png",
         sourceUrl: "https://www.nasa.gov/mission_pages/artemis/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -31502,7 +31502,7 @@ window.ATLAS_DATA = {
             cosparId: "2007-004B;2007-004C",
             description: "Program: Explorer",
             rawDescription: "ag:nasa,gsfc;fam:Explorer;m:125kg;m0:77kg;dim:40x10x3m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/artemis.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -31595,7 +31595,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925-9.5 · Program: Mars Scout",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/phoenix.png",
         sourceUrl: "https://www.nasa.gov/mission_pages/phoenix/main/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -31621,7 +31621,7 @@ window.ATLAS_DATA = {
             cosparId: "2007-034A",
             description: "Program: Mars Scout",
             rawDescription: "ag:nasa,jpl;fam:Mars Scout;m:680kg;m0:350kg;dim:5.5x2.4x2.2m;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/phoenix.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -31850,7 +31850,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 2022",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/kaguya.png",
         sourceUrl: "https://www.kaguya.jaxa.jp/en/index.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -31873,7 +31873,7 @@ window.ATLAS_DATA = {
             cosparId: "2007-039A",
             description: "",
             rawDescription: "ag:jaxa;m:2885kg;m0:1984kg;dim:32x32x12.8m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/kaguya.png" ]
         }, {
             name: "Okina;R-STAR",
             rawNames: "Okina;R-STAR",
@@ -31884,7 +31884,7 @@ window.ATLAS_DATA = {
             cosparId: "2007-039B",
             description: "",
             rawDescription: "sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/kaguya-i.png" ]
         }, {
             name: "Ouna; VRAD",
             rawNames: "Ouna; VRAD",
@@ -32276,7 +32276,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7925H-9.5 · Program: Discovery · First orbiter around two destinations other than Earth · First dwarf planet orbiter",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/dawn.png",
         sourceUrl: "https://dawn.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -32302,7 +32302,7 @@ window.ATLAS_DATA = {
             cosparId: "2007-043A",
             description: "Program: Discovery · First orbiter around two destinations other than Earth",
             rawDescription: "ag:nasa,jpl;fam:Discovery;First orbiter around two destinations other than Earth;m:1217.7kg;m0:747m;dim:19.7x6.64x1.77m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/dawn.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -32459,7 +32459,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-3A · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e1.png",
         sourceUrl: "https://www.cnsa.gov.cn/n615709/n772514/n772543/93747.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -32488,7 +32488,7 @@ window.ATLAS_DATA = {
             cosparId: "2007-051A",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;m:2350kg;m0:1150kg;dim:18x2.2x2.2m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -32628,7 +32628,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: PSLV-XL",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chandrayaan1.png",
         sourceUrl: "https://www.isro.org/chandrayaan/htmls/home.htm",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -32651,7 +32651,7 @@ window.ATLAS_DATA = {
             cosparId: "2008-052A",
             description: "",
             rawDescription: "ag:isro;m:1050kg;m0:523kg;dim:3.5x1.5x1.5m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chandrayaan1.png" ]
         }, {
             name: "Chandrayaan Moon Impact Probe;MIP",
             rawNames: "{Chandrayaan Moon Impact Probe};MIP:Moon Impact Probe",
@@ -32662,7 +32662,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chandrayaan-mip.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -32752,7 +32752,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 5ECA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/planck.png",
         sourceUrl: "https://www.esa.int/Our_activities/Space_Science/Planck",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -32772,7 +32772,7 @@ window.ATLAS_DATA = {
             cosparId: "2009-026B",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/planck.png" ]
         } ],
         operationalStatus: "ended",
         orbitPoint: "L2",
@@ -32864,7 +32864,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 5ECA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/herschel.png",
         sourceUrl: "https://www.esa.int/Our_activities/Space_Science/Herschel",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -32887,7 +32887,7 @@ window.ATLAS_DATA = {
             cosparId: "2009-026A",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/herschel.png" ]
         } ],
         operationalStatus: "ended",
         orbitPoint: "L2",
@@ -33016,7 +33016,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 401 · Program: Lunar Quest",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lro.png",
         sourceUrl: "https://lro.gsfc.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -33048,7 +33048,7 @@ window.ATLAS_DATA = {
             cosparId: "2009-031A",
             description: "Program: Lunar Quest",
             rawDescription: "ag:nasa,gsfc;fam:Lunar Quest;m:1846kg;m0:949kg;dim:6.0x4.27x7.0m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lro.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -33175,7 +33175,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 401",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lcross.png",
         sourceUrl: "https://lcross.arc.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -33201,7 +33201,7 @@ window.ATLAS_DATA = {
             cosparId: "2009-031B",
             description: "",
             rawDescription: "ag:nasa,arc;m:891kg,2300kg;m0:534kg;dim:2.6x2.6x15m;w:0.55",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lcross.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -33370,7 +33370,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 202",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/akatsuki.png",
         sourceUrl: "https://akatsuki.isas.jaxa.jp/en/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -33399,7 +33399,7 @@ window.ATLAS_DATA = {
             cosparId: "2010-020D",
             description: "",
             rawDescription: "ag:jaxa;m:517kg;m0:320kg;dim:7.0x1.7x1.6m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/akatsuki.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -33548,7 +33548,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 202 · Solar Sail",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ikaros.png",
         sourceUrl: "https://www.isas.jaxa.jp/e/enterp/missions/ikaros/index.shtml",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -33577,7 +33577,7 @@ window.ATLAS_DATA = {
             cosparId: "2010-020E",
             description: "Solar Sail",
             rawDescription: "ag:jaxa;Solar Sail;m:310kg;m0:290kg;dim:20x20x0.8m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ikaros.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -33653,7 +33653,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 202",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/shinen1.png",
         sourceUrl: "https://www.unisec.jp/unitec-1/en/top.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -33673,7 +33673,7 @@ window.ATLAS_DATA = {
             cosparId: "2010-020F",
             description: "",
             rawDescription: "ag:jaxa, \tUNISEC;m:20kg;dim:0.4x0.4x0.4m;sc:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/shinen1.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -33859,7 +33859,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-3C · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e2.png",
         sourceUrl: "https://moon.bao.ac.cn/index_en.jsp",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -33882,7 +33882,7 @@ window.ATLAS_DATA = {
             cosparId: "2010-050A",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;m:2480kg;m0:1180kg;dim:18x2.2x2.6m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e2.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -34100,7 +34100,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "NASA active mission verified 2026-10-20",
         description: "Launch vehicle: Atlas V 551 · Program: New Frontiers · First solar powered outer planets mission",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/juno.png",
         sourceUrl: "https://www.nasa.gov/mission_pages/juno/main/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -34129,7 +34129,7 @@ window.ATLAS_DATA = {
             cosparId: "2011-040A",
             description: "Program: New Frontiers · First solar powered outer planets mission",
             rawDescription: "ag:nasa,jpl;fam:New Frontiers;m:3626kg;m0:1593kg;dim:22x16x3.5m;sc:0.75;First solar powered outer planets mission",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/juno.png" ]
         } ],
         operationalStatus: "ongoing",
         supersededPlans: [ {
@@ -34330,7 +34330,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta II 7920H-10 · Program: Discovery",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/grail.png",
         sourceUrl: "https://www.nasa.gov/mission_pages/grail/main/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -34356,7 +34356,7 @@ window.ATLAS_DATA = {
             cosparId: "2011-046A;2011-046B",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,gsfc;fam:Discovery;m:202.4kg;m0:132.6kg;dim:2.2x1.2x1.0m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/grail.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -34438,7 +34438,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Zenit 2SB",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/phobos-grunt.png",
         sourceUrl: "https://phobos.cosmos.ru/index.php?id=285&L=2",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -34461,7 +34461,7 @@ window.ATLAS_DATA = {
             cosparId: "2011-065A",
             description: "",
             rawDescription: "ag:rosc,lav,iki;m:13505kg;m0:2300kg;dim:4.6x1.4x5.0m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/phobos-grunt.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -34483,7 +34483,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:cnsa;m:115kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/yinghuo.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -34641,7 +34641,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 541 · Program: Flagship",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/curiosity.png",
         sourceUrl: "https://mars.jpl.nasa.gov/msl/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -34676,7 +34676,7 @@ window.ATLAS_DATA = {
             cosparId: "2011-070A",
             description: "Program: Flagship",
             rawDescription: "ag:nasa,jpl;fam:Flagship;m:3839kg;m0:899kg;dim:3.0x2.7x2.2m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/curiosity.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -34808,7 +34808,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Minotaur V · Program: Lunar Quest · Laser Communications Demonstration",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ladee.png",
         sourceUrl: "https://www.nasa.gov/mission_pages/LADEE/main/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -34831,7 +34831,7 @@ window.ATLAS_DATA = {
             cosparId: "2013-047A",
             description: "Program: Lunar Quest · Laser Communications Demonstration",
             rawDescription: "ag:nasa,arc;fam:Lunar Quest;m:383kg;m0:248kg;dim:1.85x1.85x2.37m;sc:0.2;Laser Communications Demonstration",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ladee.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -34950,7 +34950,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: PSLV-XL",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mom.png",
         sourceUrl: "https://www.isro.gov.in/pslv-c25-mars-orbiter-mission",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -34979,7 +34979,7 @@ window.ATLAS_DATA = {
             cosparId: "2013-060A",
             description: "",
             rawDescription: "ag:isro;m:1337kg;m0:475kg;dim:5.4x3.5x2.2m;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mom.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -35118,7 +35118,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 401 · Program: Mars Scout",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/maven.png",
         sourceUrl: "https://lasp.colorado.edu/home/maven/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -35144,7 +35144,7 @@ window.ATLAS_DATA = {
             cosparId: "2013-063A",
             description: "Program: Mars Scout",
             rawDescription: "ag:nasa,jpl;fam:Mars Scout;m:2454kg;m0:809kg;dim:11.4x2.3x2.0m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/maven.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -35303,7 +35303,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-3B G3Z · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e3-l.png",
         sourceUrl: "https://english.cntv.cn/special/lunarmission/index.shtml",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -35326,7 +35326,7 @@ window.ATLAS_DATA = {
             cosparId: "2013-070A",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;m:3780kg;m0:1200kg;dim:4.76x3.65x3.45m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e3-l.png" ]
         }, {
             name: "Yùtù (Rover)",
             rawNames: "Yùtù (Rover):Jade Rabbit;玉兔",
@@ -35337,7 +35337,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:120kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e3-rv.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -35427,7 +35427,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "ESA primary source verified 2026-10-20",
         description: "Launch vehicle: Soyuz 2.1B/Fregat-MT",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/gaia.png",
         sourceUrl: "https://gaia.esa.int/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -35453,7 +35453,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/gaia.png" ]
         } ],
         operationalStatus: "ended",
         orbitPoint: "L2",
@@ -35708,7 +35708,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-3C G2 · Program: clep · Re-entry Vehicle Test Mission",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e5t1.png",
         sourceUrl: "https://www.chinaspaceflight.com/satellite/Deepspace/CE5T1/CE5-T1.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -35731,7 +35731,7 @@ window.ATLAS_DATA = {
             cosparId: "2014-065A",
             description: "Program: clep · Re-entry Vehicle Test Mission",
             rawDescription: "ag:cnsa;fam:clep;m:?kg;dim:22x2.2x3.4m;sc:0.75;Re-entry Vehicle Test Mission",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e5t1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -36144,7 +36144,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 202",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/hayabusa2.png",
         sourceUrl: "https://www.hayabusa2.jaxa.jp/en",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -36176,7 +36176,7 @@ window.ATLAS_DATA = {
             cosparId: "2014-076A",
             description: "",
             rawDescription: "ag:jaxa,dlr;m:590kg;m0:500kg;dim:6.0x4.23x1.4m;w:0.65",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hayabusa2.png" ]
         }, {
             name: "SCI",
             rawNames: "SCI:Small Carry-on Impactor",
@@ -36187,7 +36187,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;sc:0.4;m:18kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/sci.png" ]
         }, {
             name: "MINERVA II 1A/1B/2",
             rawNames: "MINERVA II 1A/1B/2:Micro/Nano Experimental Robot Vehicle for Asteroid",
@@ -36198,7 +36198,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;m:3kg;sc:1.0",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/minerva2.png" ]
         }, {
             name: "MASCOT",
             rawNames: "MASCOT:Mobile Asteroid Surface Scout",
@@ -36209,7 +36209,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:dlr,cnes;m:11.3kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mascot.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -36357,7 +36357,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 202 · Hayabusa 2 piggyback missions · First Deep Space Art Probe",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/procyon.png",
         sourceUrl: "https://directory.eoportal.org/web/eoportal/satellite-missions/p/procyon",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -36386,7 +36386,7 @@ window.ATLAS_DATA = {
             cosparId: "2014-076D",
             description: "Hayabusa 2 piggyback missions",
             rawDescription: "Hayabusa 2 piggyback missions;ag:jaxa,ut;m:67kg;dim:0.55x0.55x0.63m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/procyon.png" ]
         }, {
             name: "Artsat 2 Despatch",
             rawNames: "Artsat 2 Despatch:DEep SPace Amateur Troubadour's CHallenge",
@@ -36397,7 +36397,7 @@ window.ATLAS_DATA = {
             cosparId: "2014-076C",
             description: "First Deep Space Art Probe",
             rawDescription: "First Deep Space Art Probe;ag:artsat;m:32kg;dim:0.50x0.50x0.45m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/artsat2.png" ]
         }, {
             name: "Shin-en 2;しんえん２",
             rawNames: "Shin-en 2;しんえん２",
@@ -36408,7 +36408,7 @@ window.ATLAS_DATA = {
             cosparId: "2014-076B",
             description: "",
             rawDescription: "ag:kit;m:2.85kg;dim:0.49x0.49x0.475m;sc:0.9",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/shinen2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -36510,7 +36510,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta IV Heavy",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/orion-eft1.png",
         sourceUrl: "https://www.nasa.gov/exploration/systems/mpcv/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -36533,7 +36533,7 @@ window.ATLAS_DATA = {
             cosparId: "2014-077A",
             description: "",
             rawDescription: "ag:nasa,jsc;m:21250kg;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/orion-eft1.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -36640,7 +36640,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 v1.1 · Earth and Space Weather Monitor",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/dscovr.png",
         sourceUrl: "https://epic.gsfc.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -36666,7 +36666,7 @@ window.ATLAS_DATA = {
             cosparId: "2015-007A",
             description: "Earth and Space Weather Monitor",
             rawDescription: "ag:nasa,noaa,usaf;m:570kg;dim:4.0x1.0x1.85m;Earth and Space Weather Monitor",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/dscovr.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -36854,7 +36854,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-M/Briz-M · Program: exom",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/exomars-tgo.png",
         sourceUrl: "https://exploration.esa.int/science-e/www/object/index.cfm?fobjectid=46124",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -36883,7 +36883,7 @@ window.ATLAS_DATA = {
             cosparId: "2016-017A",
             description: "Program: exom",
             rawDescription: "ag:esa,rosc;m:4332kg;m0:1365kg;dim:17.5x5.0x5.5m;sc:0.8;fam:exom",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/exomars-tgo.png" ]
         }, {
             name: "Schiaparelli EDM",
             rawNames: "Schiaparelli EDM:Entry, Descent and Landing Demonstrator Module",
@@ -36894,7 +36894,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa;m:577kg;m0:280kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/exomars-edm.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -37266,7 +37266,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 411 · Program: New Frontiers",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/osirisrex.png",
         sourceUrl: "https://www.nasa.gov/mission_pages/osiris-rex/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -37292,7 +37292,7 @@ window.ATLAS_DATA = {
             cosparId: "2016-055A",
             description: "Program: New Frontiers",
             rawDescription: "ag:nasa,gsfc;fam:New Frontiers;m:2110kg;m0:880kg;dim:6.2x2.4x3.2m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/osirisrex.png" ]
         }, {
             name: "Sample Return Capsule",
             rawNames: "{Sample Return Capsule}",
@@ -37303,7 +37303,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:46kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/osirisrex-src.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -37381,7 +37381,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon Heavy",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/tesla.png",
         sourceUrl: "https://www.spacex.com/falcon-heavy",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -37401,7 +37401,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-017A",
             description: "",
             rawDescription: "ag:spacex;m:1250kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/tesla.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -37494,7 +37494,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 401 · Program: Discovery",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/insight.png",
         sourceUrl: "https://insight.jpl.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -37517,7 +37517,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-042A",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,jpl;fam:Discovery;m:694kg;m0:358kg;dim:6x2.7x1.2m;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/insight.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -37614,7 +37614,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 401 · InSIGHT EDL Communication Relay",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/marco.png",
         sourceUrl: "https://www.jpl.nasa.gov/cubesat/missions/marco.php",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -37634,7 +37634,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-042B",
             description: "InSIGHT EDL Communication Relay",
             rawDescription: "ag:nasa,jpl;InSIGHT EDL Communication Relay;m:13.5kg;dim:0.36x0.72x0.58m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/marco.png" ]
         }, {
             name: "MarCO B;Eve",
             rawNames: "MarCO B;Eve",
@@ -37757,7 +37757,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-4C · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e4-relay.png",
         sourceUrl: "https://www.chinaspaceflight.com/satellite/Deepspace/CE-4/CE-4.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -37777,7 +37777,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-045A",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;sc:0.4;m:425kg;dim:4.2m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e4-relay.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -37879,7 +37879,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-4C",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/dslwp.png",
         sourceUrl: "https://lilacsat.hit.edu.cn/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -37905,7 +37905,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-045B",
             description: "",
             rawDescription: "ag:cnsa,HIT;m:45kg;dim:0.5x0.5x0.4m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/dslwp.png" ]
         }, {
             name: "龙江二号;DSLWP-A2",
             rawNames: "龙江二号;DSLWP-A2:Discovering the Sky at Longest Wavelengths Pathfinder",
@@ -38143,7 +38143,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Delta IV Heavy · Program: Living With a Star · First flight through solar corona",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/spp.png",
         sourceUrl: "https://solarprobe.jhuapl.edu/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -38169,7 +38169,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-065A",
             description: "Program: Living With a Star · First flight through solar corona",
             rawDescription: "ag:nasa,gsfc,apl;fam:Living With a Star;First flight through solar corona;m:685kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/spp.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -38488,7 +38488,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 5ECA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/bepicolombo.png",
         sourceUrl: "https://www.esa.int/Our_Activities/Space_Science/BepiColombo_overview2",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -38526,7 +38526,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-080A",
             description: "",
             rawDescription: "ag:asi,esa,jaxa;m0:2700kg;m:4100kg;dim:30x4.5x4m;sc:0.7;w:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/bepicolombo.png" ]
         }, {
             name: "MPO",
             rawNames: "MPO:Mercury Planetary Orbiter",
@@ -38537,7 +38537,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:asi,esa;m:1838kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/bepicolombo-mpo.png" ]
         }, {
             name: "MMO",
             rawNames: "MMO:Mercury Magnetospheric Orbiter",
@@ -38548,7 +38548,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;m:275kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/bepicolombo-mmo.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -38729,7 +38729,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-3B/G3Z · Program: clep · First lunar far side landing",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e4-l.png",
         sourceUrl: "https://www.chinaspaceflight.com/satellite/Deepspace/CE-4/CE-4.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -38755,7 +38755,7 @@ window.ATLAS_DATA = {
             cosparId: "2018-103A",
             description: "Program: clep · First lunar far side landing",
             rawDescription: "ag:cnsa;fam:clep;m:3780kg;m0:1200kg;dim:4.76x3.65x3.45m;First lunar far side landing",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e4-l.png" ]
         }, {
             name: "Yutu-2",
             rawNames: "Yutu-2",
@@ -38766,7 +38766,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:140kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e3-rv.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -38878,7 +38878,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/spaceil.png",
         sourceUrl: "https://beresheet.space",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -38901,7 +38901,7 @@ window.ATLAS_DATA = {
             cosparId: "2019-009B",
             description: "",
             rawDescription: "ag:SpaceIL;m:585kg;m0:160kg;dim:2.29x2.29x1.54m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/spaceil.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -38987,7 +38987,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Proton-M/DM-3",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/srg.png",
         sourceUrl: "https://hea.iki.rssi.ru/SRG/en/index.php",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -39010,7 +39010,7 @@ window.ATLAS_DATA = {
             cosparId: "2019-040A",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/srg.png" ]
         } ],
         operationalStatus: "ended",
         orbitPoint: "L2",
@@ -39173,7 +39173,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: LVM3",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chandrayaan2-o.png",
         sourceUrl: "https://www.isro.gov.in/chandrayaan2-home-0",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -39196,7 +39196,7 @@ window.ATLAS_DATA = {
             cosparId: "2019-042A",
             description: "",
             rawDescription: "ag:isro;m:2379kg;dim:3.2x5.8x2.1m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chandrayaan2-o.png" ]
         }, {
             name: "Vikram",
             rawNames: "Vikram",
@@ -39207,7 +39207,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:isro;m:1471kg;dim:2.5x2x1.2m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chandrayaan2-l.png" ]
         }, {
             name: "Pragyan",
             rawNames: "Pragyan",
@@ -39218,7 +39218,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:isro;m:27kg;dim:0.9x0.75x0.85m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chandrayaan2-rv.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -39495,7 +39495,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 411 · Program: M-class · Heliophysics Observatory",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/solarorbiter.png",
         sourceUrl: "https://www.esa.int/Our_Activities/Space_Science/Solar_Orbiter",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -39521,7 +39521,7 @@ window.ATLAS_DATA = {
             cosparId: "2020-010A",
             description: "Program: M-class · Heliophysics Observatory",
             rawDescription: "ag:esa;fam:M-class;m0:1500kg;m:1750kg;dim:18x3.0x2.5m;sc:0.75;Heliophysics Observatory",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/solarorbiter.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -39640,7 +39640,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 202",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/emm-hope.png",
         sourceUrl: "https://www.emiratesmarsmission.ae/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -39666,7 +39666,7 @@ window.ATLAS_DATA = {
             cosparId: "2020-047A",
             description: "",
             rawDescription: "ag:uaesa;m:1350kg;m0:550kg;dim:7.9x3x3.5m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/emm-hope.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -39856,7 +39856,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-5 · Program: Tianwen",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mgrso.png",
         sourceUrl: "https://chinaspacereport.com/unmanned/planetary/mars-mission/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -39876,7 +39876,7 @@ window.ATLAS_DATA = {
             cosparId: "2020-049A",
             description: "Program: Tianwen",
             rawDescription: "ag:cnsa;fam:Tianwen;m:3175kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mgrso.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -39887,7 +39887,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:cnsa;m:1745kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mgrso-l.png" ]
         }, {
             name: "Zhurong;祝融",
             rawNames: "Zhurong;祝融",
@@ -39898,7 +39898,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:240kg;dim:2.6x3.0x1.85m;ag:cnsa;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/tianwen-rv.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -40043,7 +40043,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 541 · Sample Caching Mission · Program: MSR",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mars2020.png",
         sourceUrl: "https://www.nasa.gov/mars2020",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -40072,7 +40072,7 @@ window.ATLAS_DATA = {
             cosparId: "2020-052A",
             description: "Sample Caching Mission",
             rawDescription: "ag:nasa,jpl;m:1025kg;dim:3.0x2.7x2.2m;sc:0.5;Sample Caching Mission",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mars2020.png" ]
         }, {
             name: "Ingenuity;MHS",
             rawNames: "Ingenuity;MHS:Mars Helicopter Scout",
@@ -40083,7 +40083,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: MSR",
             rawDescription: "ag:nasa,jpl;fam:MSR;m:1.8kg;dim:;sc:0.7;",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ingenuity.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -40389,7 +40389,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-5 · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e5.png",
         sourceUrl: "https://www.chinaspaceflight.com/satellite/Deepspace/CE-5/CE-5.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -40409,7 +40409,7 @@ window.ATLAS_DATA = {
             cosparId: "2020-087A",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;m:8200kg;sc:0.75;w:0.67",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e5.png" ]
         }, {
             name: "Chang'e 5 Lander",
             rawNames: "{Chang'e 5 Lander}",
@@ -40420,7 +40420,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e5l.png" ]
         }, {
             name: "Chang'e 5 Return Stage",
             rawNames: "{Chang'e 5 Return Stage}",
@@ -40431,7 +40431,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e5sr.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -40721,7 +40721,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Atlas V 401 · Program: discovery",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lucy.png",
         sourceUrl: "https://www.nasa.gov/lucy",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -40744,7 +40744,7 @@ window.ATLAS_DATA = {
             cosparId: "2021-093A",
             description: "Program: discovery",
             rawDescription: "ag:nasa,gsfc,swri;fam:discovery;m:1550kg;m0:821kg;dim:15.8x7.2x2.78m;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lucy.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -40885,7 +40885,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: AIDA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/dart.png",
         sourceUrl: "https://dart.jhuapl.edu/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -40911,7 +40911,7 @@ window.ATLAS_DATA = {
             cosparId: "2021-110A",
             description: "Program: AIDA",
             rawDescription: "ag:nasa,apl;fam:AIDA;dim:19x2x2.6m;m:676kg;m0:500kg;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/dart.png" ]
         }, {
             name: "LICIACube",
             rawNames: "LICIACube:Light Italian Cubesat for Imaging of Asteroids",
@@ -40922,7 +40922,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:asi,Argotec;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/licia.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -41021,7 +41021,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 5 ECA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/webb.png",
         sourceUrl: "https://webb.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -41050,7 +41050,7 @@ window.ATLAS_DATA = {
             cosparId: "2021-130A",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/webb.png" ]
         } ],
         operationalStatus: "ongoing",
         orbitPoint: "L2",
@@ -41164,7 +41164,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Electron · Program: SBIR · 12U Cubesat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/capstone.png",
         sourceUrl: "https://www.nasa.gov/directorates/spacetech/small_spacecraft/capstone",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -41187,7 +41187,7 @@ window.ATLAS_DATA = {
             cosparId: "2022-070A",
             description: "Program: SBIR · 12U Cubesat",
             rawDescription: "ag:nasa,ames,Advanced Space;fam:SBIR;12U Cubesat;m:25kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/capstone.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -41294,7 +41294,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: klep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/danuri.png",
         sourceUrl: "https://www.kari.re.kr/eng/sub03_04.do",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -41314,7 +41314,7 @@ window.ATLAS_DATA = {
             cosparId: "2022-094A",
             description: "Program: klep",
             rawDescription: "ag:kari;fam:klep;sc:0.6;m:678kg;dim:6.3x3.2x2.7m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/danuri.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -41498,7 +41498,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS 1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/orion.png",
         sourceUrl: "https://www.nasa.gov/artemisprogram",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -41524,7 +41524,7 @@ window.ATLAS_DATA = {
             cosparId: "2022-156A",
             description: "",
             rawDescription: "ag:nasa,jsc,esa;m:21250kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/orion.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -41657,7 +41657,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/icecube.png",
         sourceUrl: "https://www.nasa.gov/feature/goddard/lunar-icecube-to-take-on-big-mission-from-small-package",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -41677,7 +41677,7 @@ window.ATLAS_DATA = {
             cosparId: "L-ICECUBE",
             description: "",
             rawDescription: "ag:Morehouse State University,nasa;m:~14kg;dim:0.7x0.2x0.3m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/icecube.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -41787,7 +41787,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunahmap.png",
         sourceUrl: "https://lunahmap.asu.edu/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -41810,7 +41810,7 @@ window.ATLAS_DATA = {
             cosparId: "LUNAH-MAP",
             description: "",
             rawDescription: "ag:nasa,asu;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunahmap.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -41883,7 +41883,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/omotenashi.png",
         sourceUrl: "https://www.isas.jaxa.jp/home/omotenashi/index.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -41906,7 +41906,7 @@ window.ATLAS_DATA = {
             cosparId: "OMOTENASH",
             description: "",
             rawDescription: "ag:jaxa;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/omotenashi.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -41996,7 +41996,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/equuleus.png",
         sourceUrl: "https://www.space.t.u-tokyo.ac.jp/equuleus/en/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42019,7 +42019,7 @@ window.ATLAS_DATA = {
             cosparId: "EQUULEUS",
             description: "",
             rawDescription: "ag:jaxa;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/equuleus.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -42095,7 +42095,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat · Solar Sail",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/nea-scout.png",
         sourceUrl: "https://www.nasa.gov/content/nea-scout",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42115,7 +42115,7 @@ window.ATLAS_DATA = {
             cosparId: "NEA-SCOUT",
             description: "Solar Sail",
             rawDescription: "Solar Sail;ag:nasa,msfc;m:12kg;dim:9x9x0.3m;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/nea-scout.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -42208,7 +42208,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/biosentinel.png",
         sourceUrl: "https://www.nasa.gov/centers/ames/engineering/projects/biosentinel.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42228,7 +42228,7 @@ window.ATLAS_DATA = {
             cosparId: "BIOSENTNL",
             description: "",
             rawDescription: "ag:nasa,arc;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/biosentinel.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -42292,7 +42292,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/cusp.png",
         sourceUrl: "https://www.nasa.gov/feature/goddard/2016/heliophysics-cubesat-to-launch-on-nasa-s-sls",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42312,7 +42312,7 @@ window.ATLAS_DATA = {
             cosparId: "CUSP",
             description: "",
             rawDescription: "ag:nasa,swri;sc:0.8",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/cusp.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -42414,7 +42414,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/argomoon.png",
         sourceUrl: "https://www.argotec.it/online/what-we-do/small-satellite-unit/#tab-3",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42434,7 +42434,7 @@ window.ATLAS_DATA = {
             cosparId: "ARGOMOON",
             description: "",
             rawDescription: "ag:asi;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/argomoon.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -42524,7 +42524,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunir.png",
         sourceUrl: "https://www.nasa.gov/feature/nasa-selects-lockheed-martin-s-lunir-cubesat-for-artemis-i-secondary-payload",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42544,7 +42544,7 @@ window.ATLAS_DATA = {
             cosparId: "LUNIR",
             description: "",
             rawDescription: "ag:nasa;m:14kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunir.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -42620,7 +42620,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS · 6U CubeSat",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/tmiles.png",
         sourceUrl: "https://miles-space.com",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42640,7 +42640,7 @@ window.ATLAS_DATA = {
             cosparId: "TEAMMILES",
             description: "",
             rawDescription: "ag:nasa,Fluid and Reason;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/tmiles.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -42781,7 +42781,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/hakuto-r.png",
         sourceUrl: "https://ispace-inc.com/hakuto-r/eng/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42807,7 +42807,7 @@ window.ATLAS_DATA = {
             cosparId: "2022-168A",
             description: "",
             rawDescription: "ag:ispace;m:340kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hakuto-r.png" ]
         }, {
             name: "Rashid;رشيد",
             rawNames: "Rashid;رشيد",
@@ -42818,7 +42818,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:MBRSC;m:10kg;dim:0.5x0.5x0.8m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/rashid.png" ]
         }, {
             name: "SORA-Q;ソラキュー",
             rawNames: "SORA-Q;ソラキュー",
@@ -42829,7 +42829,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa,Takara-Tomy;m:250g",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/soraq.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -42944,7 +42944,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunar-flashlight.png",
         sourceUrl: "https://www.jpl.nasa.gov/missions/lunar-flashlight/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -42964,7 +42964,7 @@ window.ATLAS_DATA = {
             cosparId: "2022-168B",
             description: "",
             rawDescription: "ag:nasa,jpl;m:~12kg;dim:0.7x0.7x0.3m;sc:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunar-flashlight.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -43199,7 +43199,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 5ECA · Program: L-class",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/juice.png",
         sourceUrl: "https://www.esa.int/Science_Exploration/Space_Science/Juice",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -43228,7 +43228,7 @@ window.ATLAS_DATA = {
             cosparId: "2023-053A",
             description: "Program: L-class",
             rawDescription: "ag:esa;m:5963kg;m0:2900kg;fam:L-class;dim:28.4x3.9x4.0m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/juice.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -43317,7 +43317,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: M-class",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/euclid.png",
         sourceUrl: "https://sci.esa.int/euclid",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -43340,7 +43340,7 @@ window.ATLAS_DATA = {
             cosparId: "2023-092A",
             description: "",
             rawDescription: "m:2160kg;dim:4.5x3.1m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/euclid.png" ]
         } ],
         operationalStatus: "ongoing",
         orbitPoint: "L2",
@@ -43529,7 +43529,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "ISRO component distinction; current propulsion-module status unconfirmed",
         description: "Launch vehicle: LVM3",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chandrayaan2-l.png",
         sourceUrl: "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -43555,7 +43555,7 @@ window.ATLAS_DATA = {
             cosparId: "2023-098A",
             description: "",
             rawDescription: "ag:isro;m:1752kg;dim:2.5x2x1.2m",
-            icons: [ "assets/placeholder.svg" ],
+            icons: [ "assets/probes/chandrayaan2-l.png" ],
             rawStatus: "o",
             operationalStatus: "dormant"
         }, {
@@ -43568,7 +43568,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:isro;m:27kg;dim:0.9x0.75x0.85m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ],
+            icons: [ "assets/probes/chandrayaan2-rv.png" ],
             rawStatus: "o",
             operationalStatus: "dormant"
         }, {
@@ -43581,7 +43581,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:isro;m:2148kg;dim:3.2x5.8x2.1m;sc:1",
-            icons: [ "assets/placeholder.svg" ],
+            icons: [ "assets/probes/chandrayaan2-o.png" ],
             rawStatus: "o",
             operationalStatus: "unknown"
         } ],
@@ -43679,7 +43679,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Soyuz 2.1B/Fregat-MT",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna25.png",
         sourceUrl: "https://www.russianspaceweb.com/luna_glob.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -43699,7 +43699,7 @@ window.ATLAS_DATA = {
             cosparId: "2023-118A",
             description: "",
             rawDescription: "ag:rosc,iki;m:1750kg;m0:780kg;sc:0.45",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna25.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -43789,7 +43789,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: PSLV XL · Solar Coronograph",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/aditya-l1.png",
         sourceUrl: "https://www.isro.gov.in/Aditya_L1.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -43809,7 +43809,7 @@ window.ATLAS_DATA = {
             cosparId: "2023-131A",
             description: "Solar Coronograph",
             rawDescription: "Solar Coronograph;ag:isro;m:1475kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/aditya-l1.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -43987,7 +43987,7 @@ window.ATLAS_DATA = {
         rawStatus: "p",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-IIA 202",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/slim.png",
         sourceUrl: "https://global.jaxa.jp/projects/sas/slim/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -44013,7 +44013,7 @@ window.ATLAS_DATA = {
             cosparId: "2023-137D",
             description: "",
             rawDescription: "ag:jaxa;m:730kg;m0:200kg;dim:2.4x1.7x2.7m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/slim.png" ]
         }, {
             name: "LEV-1",
             rawNames: "LEV-1",
@@ -44024,7 +44024,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;m:2.1kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/slim-lev1.png" ]
         }, {
             name: "LEV-2",
             rawNames: "LEV-2",
@@ -44035,7 +44035,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;m:0.25kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/slim-lev2.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -44216,7 +44216,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon Heavy · Program: Discovery",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/psyche.png",
         sourceUrl: "https://jpl.nasa.gov/missions/psyche/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -44242,7 +44242,7 @@ window.ATLAS_DATA = {
             cosparId: "2023-157A",
             description: "Program: Discovery",
             rawDescription: "ag:nasa,jpl,asu;fam:Discovery;m0:1616kg;m:2747kg;dim:24.7x7.3x4,9m;sc:0.9",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/psyche.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -44335,7 +44335,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vulcan Centaur-2S · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/peregrin.png",
         sourceUrl: "https://www.astrobotic.com/peregrine",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -44358,7 +44358,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-006A",
             description: "Program: clps",
             rawDescription: "ag:nasa,Astrobotic;fam:clps;dim:1.9x1.9x2.5m;m:1313kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/peregrin.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -44456,7 +44456,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/novac.png",
         sourceUrl: "https://science.nasa.gov/lunar-discovery/deliveries/op-to2-intuitive-machines",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -44479,7 +44479,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-030A",
             description: "Program: clps",
             rawDescription: "ag:nasa,Intuitive Machines;fam:clps;m:1900kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/novac.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -44566,7 +44566,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-4C/-YZ-1S · Navigation satellites",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/dro-ab.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -44583,7 +44583,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-048A",
             description: "",
             rawDescription: "ag:CASC;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/dro-ab.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -44680,7 +44680,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-8 · Program: clep · Navigation satellites · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e4-relay.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -44697,7 +44697,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-051A",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;sc:0.4;m:600kg;dim:4.2m",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e4-relay.png" ]
         }, {
             name: "Tiandu-1",
             rawNames: "Tiandu-1",
@@ -44708,7 +44708,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-051B",
             description: "Navigation satellites · Program: clep",
             rawDescription: "Navigation satellites;ag:cnsa;fam:clep;sc:0.4;m:61kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/tiandu.png" ]
         }, {
             name: "Tiandu-2",
             rawNames: "Tiandu-2",
@@ -44945,7 +44945,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-5 · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e5.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -44962,7 +44962,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-083A",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;m:7800kg;sc:0.4;w:0.67",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e5.png" ]
         }, {
             name: "Chang'e 6 Lander",
             rawNames: "{Chang'e 6 Lander}",
@@ -44973,7 +44973,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e5l.png" ]
         }, {
             name: "Chang'e 6 Return Stage",
             rawNames: "{Chang'e 6 Return Stage}",
@@ -44984,7 +44984,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e5sr.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -45110,7 +45110,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: AIDA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/hera.png",
         sourceUrl: "https://www.esa.int/Safety_Security/Hera",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -45136,7 +45136,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-180A",
             description: "Program: AIDA",
             rawDescription: "ag:esa;fam:AIDA;m:870kg;sc:0.55",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hera.png" ]
         }, {
             name: "Milani;APEX",
             rawNames: "Milani;APEX:Asteroid Prospection Explorer",
@@ -45147,7 +45147,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hera-milani.png" ]
         }, {
             name: "Juventas",
             rawNames: "Juventas",
@@ -45158,7 +45158,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:GomSpace,GMV;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hera-juventas.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -45305,7 +45305,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon Heavy · dim.22x3x6.3m",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/europaclipper.png",
         sourceUrl: "https://europa.nasa.gov/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -45328,7 +45328,7 @@ window.ATLAS_DATA = {
             cosparId: "2024-182A",
             description: "dim.22x3x6.3m",
             rawDescription: "ag:nasa,jpl,apl;m:6065kg;m0:2616kg;dim.22x3x6.3m;sc:1.0",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/europaclipper.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -45438,7 +45438,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/blueghost.png",
         sourceUrl: "https://firefly.com/lunar-lander/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -45461,7 +45461,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-010A",
             description: "Program: clps",
             rawDescription: "ag:nasa,Firefly;fam:clps;m:600kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/blueghost.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -45581,7 +45581,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/hakuto-r.png",
         sourceUrl: "https://ispace-inc.com/hakuto-r/eng/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -45601,7 +45601,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-010B",
             description: "",
             rawDescription: "ag:ispace;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/hakuto-r.png" ]
         }, {
             name: "TENACIOUS",
             rawNames: "TENACIOUS",
@@ -45721,7 +45721,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/novac.png",
         sourceUrl: "https://science.nasa.gov/lunar-discovery/deliveries/prime-1%E2%80%93intuitive-machines",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -45750,7 +45750,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-038A",
             description: "Program: clps",
             rawDescription: "ag:nasa,Intuitive Machines;fam:clps;m:1700kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/novac.png" ]
         }, {
             name: "MAPP Rover",
             rawNames: "MAPP Rover:Mobile Autonomous Prospecting Platform",
@@ -45761,7 +45761,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:Lunar Outpost;fam:clps;",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mapp.png" ]
         }, {
             name: "Micro-Nova",
             rawNames: "Micro-Nova",
@@ -45772,7 +45772,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:Intuitive Machines;fam:clps;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/micronova.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -45839,7 +45839,7 @@ window.ATLAS_DATA = {
         rawStatus: "f",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Vulcan Centaur · Program: SIMPLEx",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunar-trailblazer.png",
         sourceUrl: "https://trailblazer.caltech.edu",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -45859,7 +45859,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-038C",
             description: "Program: SIMPLEx",
             rawDescription: "ag:nasa,jpl,Caltech;fam:SIMPLEx;m:210kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunar-trailblazer.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -46067,7 +46067,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-3B · Program: Tianwen · Near-Earth Asteroid Sample Return",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/tianwen2.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -46084,7 +46084,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-114A",
             description: "Program: Tianwen · Near-Earth Asteroid Sample Return",
             rawDescription: "ag:cnsa;fam:Tianwen;sc:0.7;Near-Earth Asteroid Sample Return",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/tianwen2.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -46176,7 +46176,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Falcon 9",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/imap.png",
         sourceUrl: "https://science.nasa.gov/mission/imap/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -46199,7 +46199,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-215A",
             description: "",
             rawDescription: "ag:nasa,jhuapl;sc:0.75;m:900kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/imap.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -46280,7 +46280,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Falcon 9 · Heliophysics Observatory",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/swfo-l1.png",
         sourceUrl: "https://swww.nesdis.noaa.gov/OPPA/swfo-L1.php",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -46300,7 +46300,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-215B",
             description: "Heliophysics Observatory",
             rawDescription: "ag:nasa,noaa;m:400kg;sc:0.75;Heliophysics Observatory",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/swfo-l1.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -46378,7 +46378,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Falcon 9 · Program: stp",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/carruthers.png",
         sourceUrl: "https://science.nasa.gov/mission/carruthers-geocorona-observatory/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -46398,7 +46398,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-215C",
             description: "Program: stp",
             rawDescription: "ag:nasa;dim:40x40m;fam:stp;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/carruthers.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -46537,7 +46537,7 @@ window.ATLAS_DATA = {
         rawStatus: "o",
         statusBasis: "source snapshot",
         description: "Launch vehicle: New Glenn · Program: SIMPLEx",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/escapade.png",
         sourceUrl: "https://science.nasa.gov/mission/escapade/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -46563,7 +46563,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-260A",
             description: "Program: SIMPLEx",
             rawDescription: "ag:nasa,UCB,Rocket Lab;fam:SIMPLEx;m:90kg;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/escapade.png" ]
         }, {
             name: "Gold",
             rawNames: "Gold",
@@ -46574,7 +46574,7 @@ window.ATLAS_DATA = {
             cosparId: "2025-260B",
             description: "",
             rawDescription: "m:90kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/escapade.png" ]
         } ],
         operationalStatus: "ongoing",
         corrections: [],
@@ -46683,7 +46683,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/novac.png",
         sourceUrl: "https://science.nasa.gov/lunar-discovery/deliveries/cp-11",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -46712,7 +46712,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:nasa,Intuitive Machines;fam:clps;m:1700kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/novac.png" ]
         }, {
             name: "MAPP rover",
             rawNames: "MAPP rover",
@@ -46734,7 +46734,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:nasa;fam:clps;",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/cadre.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -46847,7 +46847,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: GSLV MkIII",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mobm.png",
         sourceUrl: "https://www.isro.gov.in/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -46867,7 +46867,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:isro,cnes;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mobm.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -46994,7 +46994,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon Heavy · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/peregrin.png",
         sourceUrl: "https://www.astrobotic.com/peregrine",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -47020,7 +47020,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:nasa,Astrobotic;fam:clps;dim:1.9x1.9x2.5m;m:1313kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/peregrin.png" ]
         }, {
             name: "FLIP",
             rawNames: "FLIP:FLEX Lunar Innovation Platform",
@@ -47031,7 +47031,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:Astrolab;sc:0.2",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/flip.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -47115,7 +47115,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lunar-pathfinder.png",
         sourceUrl: "https://www.sstl.co.uk/what-we-do/lunar-mission-services/lunar-pathfinder",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -47135,7 +47135,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa,SSTL,GES;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lunar-pathfinder.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -47216,7 +47216,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/blueghost.png",
         sourceUrl: "https://firefly.com/lunar-lander/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -47239,7 +47239,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:nasa,Firefly;fam:clps;m:600kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/blueghost.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -47344,7 +47344,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS 1",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/orion.png",
         sourceUrl: "https://www.nasa.gov/artemisprogram",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -47370,7 +47370,7 @@ window.ATLAS_DATA = {
             cosparId: "2o26-069A",
             description: "",
             rawDescription: "ag:nasa,jsc,esa;m:21250kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/orion.png" ]
         } ],
         operationalStatus: "ended",
         corrections: [],
@@ -47433,7 +47433,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "NASA primary source verified 2026-10-20",
         description: "Launch vehicle: Falcon Heavy · Launched 30 August 2026 from Kennedy Space Center, LC-39A. · Commissioning during transfer toward Sun–Earth L2.",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/ngrst.png",
         sourceUrl: "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -47459,7 +47459,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ngrst.png" ]
         } ],
         operationalStatus: "ongoing",
         orbitPoint: "L2",
@@ -47629,7 +47629,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "JAXA launch-result confirmation verified 2026-10-20",
         description: "Launch vehicle: H-III",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mmx.png",
         sourceUrl: "https://global.jaxa.jp/press/2026/10/20261020-1_e.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -47661,7 +47661,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa,isas;m:4000kg;m0:;dim:14x2.1x4.5m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ],
+            icons: [ "assets/probes/mmx.png" ],
             rawStatus: "pl",
             operationalStatus: "ongoing"
         }, {
@@ -47685,7 +47685,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:dlr,cnes;m:29kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mmx-rv.png" ]
         } ],
         operationalStatus: "ongoing",
         rawLaunchDate: "2026-10-10",
@@ -47776,7 +47776,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Neutron",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/rlab-venus.png",
         sourceUrl: "https://www.rocketlabusa.com/missions/upcoming-missions/first-private-mission-to-venus/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -47796,7 +47796,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:Rocket Lab, MIT;m:20kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/rlab-venus.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -47916,7 +47916,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: New Glenn · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/viper.png",
         sourceUrl: "https://www.nasa.gov/viper",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -47939,7 +47939,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:nasa,ames,jsc;m:430kg;dim:1.8x1.8x2.6m;fam:clps;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/viper.png" ]
         }, {
             name: "Blue Moon",
             rawNames: "Blue Moon",
@@ -48048,7 +48048,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/novac.png",
         sourceUrl: "https://science.nasa.gov/lunar-discovery/deliveries/cp-11",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -48071,7 +48071,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:nasa,Intuitive Machines;fam:clps;m:1700kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/novac.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -48171,7 +48171,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS 1B",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/orion.png",
         sourceUrl: "https://www.nasa.gov/artemisprogram",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -48200,7 +48200,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:nasa,jsc,esa;m:21250kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/orion.png" ]
         }, {
             name: "HLS",
             rawNames: "HLS",
@@ -48298,7 +48298,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: TBA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/beresheet2-o.png",
         sourceUrl: "https://beresheet.space",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -48324,7 +48324,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:SpaceIL;m:630kg;dim:2.5x1.6m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/beresheet2-o.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -48335,7 +48335,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:SpaceIL;dim:1.5x1.74m;sc:1",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/beresheet2-l.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -48462,7 +48462,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Soyuz 2.1B/Fregat-MT",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/luna26.png",
         sourceUrl: "https://www.russianspaceweb.com/luna_glob.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -48482,7 +48482,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:rosc,iki;m:2250kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/luna26.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -48728,7 +48728,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-5 · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e7.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -48745,7 +48745,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;m:8200kg;sc:0.3;w:0.67",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e7.png" ]
         }, {
             name: "Chang'e 7 Orbiter",
             rawNames: "{Chang'e 7 Orbiter}",
@@ -48778,7 +48778,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:140kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e3-rv.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -49025,7 +49025,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Epsilon-2 · Interplanetary dust observation",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/destinyplus.png",
         sourceUrl: "https://destiny.isas.jaxa.jp/DestinyPlus%202017.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -49045,7 +49045,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Interplanetary dust observation",
             rawDescription: "ag:jaxa,isas;Interplanetary dust observation;m:480kg;m0:365kg;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/destinyplus.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -49283,7 +49283,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 6 · Program: exom",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/exomars-rv.png",
         sourceUrl: "https://exploration.esa.int/mars/48088-mission-overview/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -49306,7 +49306,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: exom",
             rawDescription: "ag:esa;m:345kg;dim:2.0x1.5x1.7m;fam:exom;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/exomars-rv.png" ]
         }, {
             name: "Descent Module",
             rawNames: "Descent Module",
@@ -49398,7 +49398,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/neosm.png",
         sourceUrl: "https://neocam.ipac.caltech.edu/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -49418,7 +49418,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:nasa,jpl;m:1300kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/neosm.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -49545,7 +49545,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-5 · Program: clep",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/chang-e7.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -49562,7 +49562,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clep",
             rawDescription: "ag:cnsa;fam:clep;m:8200kg;sc:0.3;w:0.67",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e7.png" ]
         }, {
             name: "Chang'e 8 Orbiter",
             rawNames: "{Chang'e 8 Orbiter}",
@@ -49584,7 +49584,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "m:140kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/chang-e3-rv.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -49696,7 +49696,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-5 · Program: Tianwen",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/tianwen3-o.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -49713,7 +49713,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: Tianwen",
             rawDescription: "ag:cnsa;fam:Tianwen;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/tianwen3-o.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -49832,7 +49832,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: CZ-5 · Program: Tianwen",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/tianwen3-ld.png",
         sourceUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -49849,7 +49849,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: Tianwen",
             rawDescription: "ag:cnsa;fam:Tianwen;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/tianwen3-ld.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -49936,7 +49936,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Yenisei · Uncrewed test flight",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/orel.png",
         sourceUrl: "https://www.russianspaceweb.com/ptk_flight_testing.html",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -49956,7 +49956,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Uncrewed test flight",
             rawDescription: "ag:rosc;m:22300kg;dim:4.47x13.9x6.08m;Uncrewed test flight;sc:0.7",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/orel.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -50077,7 +50077,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 62 · Program: F-Class",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/comet-interceptor.png",
         sourceUrl: "https://www.cometinterceptor.space/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -50100,7 +50100,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: F-Class",
             rawDescription: "ag:esa;dim:;m:900kg;sc:0.75;fam:F-Class",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/comet-interceptor.png" ]
         }, {
             name: "B1",
             rawNames: "B1",
@@ -50111,7 +50111,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;dim:;m:;sc:0.25",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/comet-interceptor-b1.png" ]
         }, {
             name: "B2",
             rawNames: "B2",
@@ -50122,7 +50122,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa;dim:;m:;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/comet-interceptor-b2.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -50348,7 +50348,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-III",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/mbre.png",
         sourceUrl: "https://space.gov.ae/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -50368,7 +50368,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:uaesa;m:2300kg;dim:16x7x3.5m;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/mbre.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -50669,7 +50669,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon Heavy · Program: New Frontiers",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/dragonfly.png",
         sourceUrl: "https://dragonfly.jhuapl.edu",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -50689,7 +50689,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: New Frontiers",
             rawDescription: "ag:nasa,apl;fam:New Frontiers;m:450kg;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/dragonfly.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -50789,7 +50789,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS 1B",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/orion.png",
         sourceUrl: "https://www.nasa.gov/artemisprogram",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -50818,7 +50818,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:nasa,jsc,esa;m:21250kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/orion.png" ]
         }, {
             name: "Lunar I-HAB",
             rawNames: "Lunar I-HAB:International Habitat",
@@ -50829,7 +50829,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa,Thales;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/ihab.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -51147,7 +51147,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Falcon 9 · Program: clps",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/blueghost.png",
         sourceUrl: "https://firefly.com/lunar-lander/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -51170,7 +51170,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "Program: clps",
             rawDescription: "ag:nasa,Firefly;fam:clps;m:600kg;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/blueghost.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -51296,7 +51296,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Angara-A5/Blok-DM",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/venera-d.png",
         sourceUrl: "https://venera-d.cosmos.ru/index.php?id=658&L=2",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -51316,7 +51316,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:rosc,iki;m:3600kg;sc:0.55",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/venera-d.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -51475,7 +51475,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: TBA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/davinci.png",
         sourceUrl: "https://ssed.gsfc.nasa.gov/davinci/mission",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -51495,7 +51495,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:nasa,gsfc;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/davinci.png" ]
         }, {
             name: "",
             rawNames: "",
@@ -51595,7 +51595,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: H-III",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lupex-l.png",
         sourceUrl: "https://www.exploration.jaxa.jp/e/program/lunarpolar/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -51615,7 +51615,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:isro,jaxa;m:6000kg;sc:0.5",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lupex-l.png" ]
         }, {
             name: "LUPEX",
             rawNames: "LUPEX:Lunar Polar Exploration",
@@ -51626,7 +51626,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;m:350kg",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lupex-rv.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -51730,7 +51730,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: SLS 1B",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/orion.png",
         sourceUrl: "https://www.nasa.gov/artemisprogram",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -51759,7 +51759,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:nasa,jsc,esa;m:21250kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/orion.png" ]
         }, {
             name: "Gateway Lunar Link",
             rawNames: "Gateway Lunar Link:European System Providing Refueling, Infrastructure and Telecommunications",
@@ -52022,7 +52022,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: LVM3",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/shukrayaan.png",
         sourceUrl: "https://www.isro.gov.in/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -52042,7 +52042,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:isro;m:2500kg;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/shukrayaan.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -52159,7 +52159,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 64",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/heracles.png",
         sourceUrl: "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/Landing_on_the_Moon_and_returning_home_Heracles",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -52179,7 +52179,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa;m:8500kg;dim:4.5x6m;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/heracles.png" ]
         }, {
             name: "LDE",
             rawNames: "{LDE:Lunar Descent Element}",
@@ -52190,7 +52190,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:jaxa;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/heracles-lde.png" ]
         }, {
             name: "Heracles Rover",
             rawNames: "{Heracles Rover}",
@@ -52201,7 +52201,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:csa;sc:0.3",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/heracles-rv.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -52328,7 +52328,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: TBA",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/veritas.png",
         sourceUrl: "https://www.jpl.nasa.gov/news/veritas-exploring-the-deep-truths-of-venus",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -52348,7 +52348,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:nasa,jpl;sc:0.4",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/veritas.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -52426,7 +52426,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 62",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/vigil.png",
         sourceUrl: "https://www.esa.int/Space_Safety/Vigil",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -52446,7 +52446,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa;dim:;m:2600kg;sc:0.75",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/vigil.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -52565,7 +52565,7 @@ window.ATLAS_DATA = {
         rawStatus: "pl",
         statusBasis: "source snapshot",
         description: "Launch vehicle: Ariane 62",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/envision.png",
         sourceUrl: "https://envisionvenus.eu",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/probes.js",
         sourceFile: "data/probes.js",
@@ -52588,7 +52588,7 @@ window.ATLAS_DATA = {
             cosparId: "",
             description: "",
             rawDescription: "ag:esa;m0:1350kg;m:2600kg;sc:0.6",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/envision.png" ]
         } ],
         operationalStatus: "planned",
         corrections: [],
@@ -52664,7 +52664,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "Official source verified 2026-10-21",
         description: "Космическая обсерватория на гелиоцентрической орбите, следующей за Землёй. Основная миссия Kepler и продолжение K2.",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/kepler.png",
         sourceUrl: "https://science.nasa.gov/mission/kepler/in-depth/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -52678,7 +52678,7 @@ window.ATLAS_DATA = {
         parts: [ {
             name: "Kepler Space Telescope",
             cosparId: "2009-011A",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/kepler.png" ]
         } ],
         observatory: true,
         operationalStatus: "ended",
@@ -52796,7 +52796,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "Official source verified 2026-10-21",
         description: "Инфракрасная космическая обсерватория на гелиоцентрической орбите, следующей за Землёй.",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/spitzer.png",
         sourceUrl: "https://science.nasa.gov/mission/spitzer/",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -52810,7 +52810,7 @@ window.ATLAS_DATA = {
         parts: [ {
             name: "Spitzer Space Telescope",
             cosparId: "2003-038A",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/spitzer.png" ]
         } ],
         observatory: true,
         operationalStatus: "ended",
@@ -52949,7 +52949,7 @@ window.ATLAS_DATA = {
         rawStatus: "s",
         statusBasis: "Official source verified 2026-10-21",
         description: "Технологическая миссия ESA в окрестности точки Солнце — Земля L1. Научная программа завершена 30 июня 2017 года; аппарат выключен 18 июля 2017 года.",
-        image: "assets/placeholder.svg",
+        image: "assets/probes/lisapf.png",
         sourceUrl: "https://www.esa.int/Enabling_Support/Operations/LISA_Pathfinder_operations",
         sourceRecordUrl: "https://github.com/ofrohn/seh/blob/3e532f745efb46f84fc50c23f63c5b155fca615d/data/scopes.js",
         sourceFile: "data/scopes.js",
@@ -52963,7 +52963,7 @@ window.ATLAS_DATA = {
         parts: [ {
             name: "Laser Interferometer Space Antenna Pathfinder",
             cosparId: "2015-070A",
-            icons: [ "assets/placeholder.svg" ]
+            icons: [ "assets/probes/lisapf.png" ]
         } ],
         observatory: true,
         operationalStatus: "ended",
@@ -53016,79 +53016,79 @@ window.ATLAS_DATA = {
         id: "sun",
         name: "Солнце",
         nameEn: "Sun",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/sun.png",
         sourceCode: "sol"
     }, {
         id: "mercury",
         name: "Меркурий",
         nameEn: "Mercury",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/mercury.png",
         sourceCode: "mer"
     }, {
         id: "venus",
         name: "Венера",
         nameEn: "Venus",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/venus2.png",
         sourceCode: "ven"
     }, {
         id: "earth",
         name: "Земля",
         nameEn: "Earth",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/earth.png",
         sourceCode: "ter"
     }, {
         id: "moon",
         name: "Луна",
         nameEn: "Moon",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/moon.png",
         sourceCode: "lun"
     }, {
         id: "mars",
         name: "Марс",
         nameEn: "Mars",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/mars.png",
         sourceCode: "mar"
     }, {
         id: "jupiter",
         name: "Юпитер",
         nameEn: "Jupiter",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/jupiter-cassini.jpg",
         sourceCode: "jup"
     }, {
         id: "saturn",
         name: "Сатурн",
         nameEn: "Saturn",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/saturn.png",
         sourceCode: "sat"
     }, {
         id: "uranus",
         name: "Уран",
         nameEn: "Uranus",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/uranus.png",
         sourceCode: "ura"
     }, {
         id: "neptune",
         name: "Нептун",
         nameEn: "Neptune",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/neptune.png",
         sourceCode: "nep"
     }, {
         id: "pluto",
         name: "Плутон",
         nameEn: "Pluto",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/pluto.png",
         sourceCode: "plu"
     }, {
         id: "asteroid",
         name: "Малые тела",
         nameEn: "Small bodies",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/ceres.png",
         sourceCode: null
     }, {
         id: "comet",
         name: "Кометы",
         nameEn: "Comets",
-        image: "assets/placeholder.svg",
+        image: "assets/planets/comet.png",
         sourceCode: null
     }, {
         id: "interstellar",
