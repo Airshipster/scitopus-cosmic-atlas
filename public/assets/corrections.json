@@ -1,0 +1,119 @@
+[
+  {
+    "missionId": "voyager2",
+    "field": "events.saturn-flyby.date",
+    "before": "1981-08-05",
+    "after": "1981-08-25",
+    "sourceUrl": "https://science.nasa.gov/mission/voyager/planetary-voyage/",
+    "note": "NASA mission summary date; replaces a clear day-number typo in upstream.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "jwst",
+    "field": "agencies,countries",
+    "before": "Agency absent;United States/Europe",
+    "after": "NASA/ESA/CSA;United States/Europe/Canada",
+    "sourceUrl": "https://science.nasa.gov/mission/webb/key-facts-international/",
+    "note": "NASA identifies NASA as lead partner with ESA and CSA.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "jwst",
+    "field": "events.L2-orbit-insertion.date",
+    "before": "2022-01-23",
+    "after": "2022-01-24",
+    "sourceUrl": "https://science.nasa.gov/blogs/webb/2022/01/24/orbital-insertion-burn-a-success-webb-arrives-at-l2/",
+    "note": "NASA reports L2 insertion burn on January24.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "gaia",
+    "field": "outcome,endDate",
+    "before": "ongoing",
+    "after": "success;2025-03-27",
+    "sourceUrl": "https://www.esa.int/ESA_Multimedia/Images/2025/03/The_final_commands_are_sent_to_Gaia",
+    "note": "ESA final commands sent27March2025; operational mission complete.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "roman",
+    "field": "launchDate,outcome",
+    "before": "2027-05;planned",
+    "after": "2026-08-30;ongoing",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+    "note": "NASA confirms30August2026launch and a three-month commissioning journey towardSun–EarthL2.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "wmap",
+    "field": "destination",
+    "before": null,
+    "after": "Sun–Earth L2",
+    "sourceUrl": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+    "note": "NASA mission overview documents Sun–EarthL2 observations; upstream scopes record omits the science-orbit event.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "rosetta",
+    "field": "outcome,endDate",
+    "before": "ongoing;null",
+    "after": "success;2016-09-30",
+    "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Mission_complete_Rosetta_s_journey_ends_in_daring_descent_to_comet",
+    "note": "ESA confirms mission completion on 30 September 2016. Upstream global o is stale; all source part statuses are s and the final touchdown has an explicit eom marker.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "stereob",
+    "field": "outcome,operationalStatus,endDate",
+    "before": "ongoing;ongoing;null",
+    "after": "success;ended;2018-10-17",
+    "sourceUrl": "https://science.nasa.gov/mission/stereo/",
+    "note": "NASA records STEREO-B mission end on 17 October 2018. Last carrier contact was 23 September 2016; recovery support continued until 17 October 2018. Success denotes the completed scientific mission, not continued spacecraft operation.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "chandrayaan3",
+    "field": "outcome,component statuses",
+    "before": "ongoing;lander o/rover o/propulsion o",
+    "after": "unknown;lander success/rover success/propulsion status unconfirmed",
+    "sourceUrl": "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html",
+    "note": "ISRO states all lunar mission objectives were met and the lander/rover operated for one lunar day. The propulsion module continued SHAPE observations in Earth orbit; the 2025 ISRO mission brochure also reports continued PM operation. Its status in October 2026 is not established, so overall operational status is unknown rather than ended or ongoing.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "juno",
+    "field": "events.2025-07-atmospheric-entry",
+    "before": "Past dated eom event",
+    "after": "Moved to supersededPlans; not treated as executed",
+    "sourceUrl": "https://science.nasa.gov/mission/juno/",
+    "note": "The NASA Juno page, updated 4 July 2026, labels Juno an active mission. Its upstream July 2025 atmospheric-entry plan was not an actual end event and is retained separately as a superseded historical plan.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "mmx",
+    "field": "launchDate,launchDateTime,outcome",
+    "before": "2026-10-10;null;planned",
+    "after": "2026-10-19;2026-10-19T19:41:03Z;ongoing",
+    "sourceUrl": "https://global.jaxa.jp/press/2026/10/20261020-1_e.html",
+    "note": "Official JAXA launch-result release confirms liftoff at 04:41:03 JST on 20 October 2026 and subsequent spacecraft separation/injection. JST is UTC+09:00, so the exact UTC instant is 19 October 2026 at 19:41:03. The base source snapshot remains 18 October; this correction was verified on 20 October.",
+    "verifiedDate": "2026-10-20"
+  },
+  {
+    "missionId": "lisapathfinder",
+    "field": "endDate",
+    "previous": "2016-07-18",
+    "corrected": "2017-07-18",
+    "sourceUrl": "https://www.esa.int/ESA_Multimedia/Videos/2017/07/Lisa_Pathfinder_end_of_Mission",
+    "reason": "ESA confirms end of mission on 18 July 2017; upstream scope year is incorrect.",
+    "verifiedDate": "2026-10-21"
+  },
+  {
+    "missionId": "kepler",
+    "field": "endDate",
+    "previous": "2018-10-23",
+    "corrected": "2018-10-30",
+    "sourceUrl": "https://science.nasa.gov/mission/kepler/in-depth/",
+    "reason": "Distinguish the final observation from NASA retirement announcement on 30 October.",
+    "verifiedDate": "2026-10-21"
+  }
+]
